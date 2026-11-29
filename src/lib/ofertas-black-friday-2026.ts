@@ -137,6 +137,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     detalhe: 'A versão preta do Libra Colour tem ecrã a cores de 7 polegadas e botões para virar a página. A ficha da Worten distingue esta cor da versão branca.',
     loja: 'worten',
     url: 'https://www.worten.pt/produtos/kobo-libra-colour-black-8019397',
+    alternativa: { loja: 'amazon', url: 'https://www.amazon.es/dp/B0CZXX465Z' },
     imagem: {
       src: 'https://www.worten.pt/i/0bf85fca4caa0f186f450ec6f823698e7d507873',
       alt: 'Kobo Libra Colour preto, com ecrã a cores e dois botões laterais',
@@ -175,6 +176,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     detalhe: 'A frente dobra-se para apoiar o Libra Colour. A referência 8042389 corresponde à capa preta. O leitor é vendido separadamente.',
     loja: 'worten',
     url: 'https://www.worten.pt/produtos/capa-kobo-sleepcover-para-libra-colour-preto-8042389',
+    alternativa: { loja: 'amazon', url: 'https://www.amazon.es/dp/B0D1GTWHHJ' },
     imagem: {
       src: 'https://www.worten.pt/i/0664679a580279aad66ff5ba16db4abccfeddec8',
       alt: 'SleepCover preta da Kobo para o Libra Colour',
@@ -191,6 +193,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     detalhe: 'Capa dobrável de 6 polegadas para os modelos Clara BW e Clara Colour. A referência 8044026 identifica a versão preta.',
     loja: 'worten',
     url: 'https://www.worten.pt/produtos/capa-kobo-sleepcover-para-kobo-clara-bw-colour-preto-8044026',
+    alternativa: { loja: 'amazon', url: 'https://www.amazon.es/dp/B0D1KT1B6G' },
     imagem: {
       src: 'https://www.worten.pt/i/9f8ce66eba74603c19eb76b1a59858f862328303',
       alt: 'SleepCover preta da Kobo para o Clara BW e o Clara Colour',
