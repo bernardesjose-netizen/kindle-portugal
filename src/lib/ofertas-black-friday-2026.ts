@@ -1,7 +1,7 @@
 import { imagemAmazonApi } from './amazon-imagens-api';
 import type { OfertaBlackFriday } from '@lib/black-friday-2026';
 
-const verificadaEm = '2026-11-28';
+const verificadaEm = '2026-11-29';
 
 export const OFERTAS_BLACK_FRIDAY_2026 = [
   {
@@ -170,37 +170,33 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     verificadaEm,
   },
   {
-    id: 'kobo-clara-colour',
-    nome: 'Kobo Clara Colour de 6″, 16 GB',
-    detalhe: 'Modelo preto e compacto para ler EPUB e ver imagens a cores. É uma opção para quem quer um ecrã menor que o do Libra Colour e dispensa botões físicos.',
+    id: 'sleepcover-libra-colour-preta',
+    nome: 'Capa Kobo SleepCover preta para Libra Colour',
+    detalhe: 'A frente dobra-se para apoiar o Libra Colour. A referência 8042389 corresponde à capa preta. O leitor é vendido separadamente.',
     loja: 'worten',
-    url: 'https://www.worten.pt/produtos/kobo-clara-colour-8019396',
+    url: 'https://www.worten.pt/produtos/capa-kobo-sleepcover-para-libra-colour-preto-8042389',
     imagem: {
-      src: 'https://www.worten.pt/i/af83f4b0035c72971acf94b3bed0640312fd8338',
-      alt: 'Kobo Clara Colour preto',
+      src: 'https://www.worten.pt/i/0664679a580279aad66ff5ba16db4abccfeddec8',
+      alt: 'SleepCover preta da Kobo para o Libra Colour',
       credito: 'Imagem disponibilizada pela Worten via Awin',
     },
-    alternativa: { loja: 'amazon', url: 'https://www.amazon.es/dp/B0CZY1LRT4' },
-    preco: '169,99 €',
-    referencia: 'PVP recomendado de 189,99 € indicado pela Worten',
-    etiqueta: 'Black Friday Worten',
+    preco: '39,99 €',
+    etiqueta: 'Venda direta Worten',
     destaque: true,
     verificadaEm,
   },
   {
-    id: 'kindle-2026-worten-roxo',
-    nome: 'Kindle 2026 de 6″ em roxo com publicidade',
-    detalhe: 'A versão de 16 GB em roxo ube é vendida e entregue pela Worten. A alternativa na Amazon.es corresponde à mesma cor, memória e opção com publicidade no ecrã de bloqueio.',
+    id: 'sleepcover-clara-preta',
+    nome: 'Capa Kobo SleepCover preta para Clara BW e Clara Colour',
+    detalhe: 'Capa dobrável de 6 polegadas para os modelos Clara BW e Clara Colour. A referência 8044026 identifica a versão preta.',
     loja: 'worten',
-    url: 'https://www.worten.pt/produtos/amazon-kindle-2026-com-ads-6-16-gb-roxo-9026978',
+    url: 'https://www.worten.pt/produtos/capa-kobo-sleepcover-para-kobo-clara-bw-colour-preto-8044026',
     imagem: {
-      src: 'https://www.worten.pt/i/36e17c8483ad39e641208ca5e76973459aff8d11',
-      alt: 'Kindle de 6 polegadas de 2026 em roxo ube, com 16 GB e publicidade',
+      src: 'https://www.worten.pt/i/9f8ce66eba74603c19eb76b1a59858f862328303',
+      alt: 'SleepCover preta da Kobo para o Clara BW e o Clara Colour',
       credito: 'Imagem disponibilizada pela Worten via Awin',
     },
-    alternativa: { loja: 'amazon', url: 'https://www.amazon.es/dp/B0G4SM81G1' },
-    preco: '124,99 €',
-    referencia: 'PVP recomendado de 154,99 € indicado pela Worten',
+    preco: '29,99 €',
     etiqueta: 'Venda direta Worten',
     verificadaEm,
   },

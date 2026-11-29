@@ -1,5 +1,6 @@
 ---
 import LojasAmazonSecundarias from '@components/afiliados/LojasAmazonSecundarias.astro';
+import { imagemAmazonApi } from '@lib/amazon-imagens-api';
 import { imagemParaAsin } from '@lib/asin-images';
 import LinkPrecos from '@components/afiliados/LinkPrecos.astro';
 import LinkAvaliacoes from '@components/afiliados/LinkAvaliacoes.astro';
@@ -54,7 +55,8 @@ const NOME_LOJA: Record<Props['loja'], string> = {
   wook: 'WOOK',
 };
 
-const imgSrc = imagemWorten ?? (asin ? imagemParaAsin(asin, 500) : null);
+const imagemOficial = !imagemWorten && asin ? imagemAmazonApi(asin) : null;
+const imgSrc = imagemWorten ?? imagemOficial?.src ?? (asin ? imagemParaAsin(asin, 500) : null);
 const urlFotografia = imagemWorten && urlWorten ? linkWorten(urlWorten) : undefined;
 
 // Botões de compra: o da loja principal primeiro, alternativas depois.
@@ -112,7 +114,11 @@ const paragrafos = comentario.trim().split(/\n\s*\n/).filter(Boolean);
           aria-hidden="true"
           style="background: radial-gradient(ellipse at center, rgba(249, 126, 7, 0.20) 0%, rgba(20, 110, 180, 0.15) 50%, transparent 75%);"
         />
-        {urlFotografia ? (
+        {imagemOficial && asin ? (
+          <a href={urlAfiliado(`https://www.amazon.es/dp/${asin}`)} rel="sponsored nofollow noopener" class="relative block">
+            <img src={imagemOficial.src} width={imagemOficial.largura} height={imagemOficial.altura} alt={nome} loading="lazy" decoding="async" class="block h-auto w-full object-contain" />
+          </a>
+        ) : urlFotografia ? (
           <a href={urlFotografia} rel="sponsored nofollow noopener" data-afiliado="worten" class="relative block">
             <img src={imgSrc} alt={nome} width="220" height="220" loading="lazy" decoding="async" class="block h-auto w-full object-contain" />
           </a>
