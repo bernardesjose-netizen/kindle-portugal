@@ -3,19 +3,17 @@ import FasesCampanha from '@components/afiliados/FasesCampanha.astro';
 
 const inicio = '2026-11-16T00:00:00+01:00';
 const fim = '2026-11-30T23:59:59+01:00';
+const depois = Astro.slots.has('depois');
 const agora = Date.now();
 const duranteCampanha = agora >= Date.parse(inicio) && agora <= Date.parse(fim);
 ---
 
-{duranteCampanha && (
+{duranteCampanha ? (
   <>
-    <div
-      data-campanha-inicio={inicio}
-      data-campanha-fim={fim}
-      data-esconder-fora
-    >
-      <slot />
+    <div data-campanha-inicio={inicio} data-campanha-fim={fim} data-esconder-fora={depois ? undefined : ''}>
+      <div data-so-fase="ativa"><slot /></div>
+      {depois && <div data-so-fase="fora" hidden><slot name="depois" /></div>}
     </div>
     <FasesCampanha />
   </>
-)}
+) : agora > Date.parse(fim) && <slot name="depois" />}

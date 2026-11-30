@@ -1,7 +1,7 @@
 import { imagemAmazonApi } from './amazon-imagens-api';
 import type { OfertaBlackFriday } from '@lib/black-friday-2026';
 
-const verificadaEm = '2026-11-29';
+const verificadaEm = '2026-11-30';
 
 export const OFERTAS_BLACK_FRIDAY_2026 = [
   {
@@ -33,7 +33,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       alt: 'Kindle de 6 polegadas de 2026 em grafite, sem publicidade',
       credito: 'Imagem: Amazon (Creators API)',
     },
-    etiqueta: 'Black Friday Amazon.es',
+    etiqueta: 'Venda direta Amazon.es',
     verificadaEm,
   },
   {
@@ -47,7 +47,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       alt: 'Kindle Paperwhite de 2024 em preto, visto de frente e de trás',
       credito: 'Imagem: Amazon (Creators API)',
     },
-    etiqueta: 'Black Friday Amazon.es',
+    etiqueta: 'Venda direta Amazon.es',
     destaque: true,
     verificadaEm,
   },
@@ -74,7 +74,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       url: 'https://www.pccomponentes.pt/kindle-colorsoft-e-book-7-05-16gb',
       linkAfiliado: 'https://www.awin1.com/pclick.php?p=44287954953&a=2950455&m=20983',
     },
-    etiqueta: 'Black Friday Amazon.es',
+    etiqueta: 'Venda direta Amazon.es',
     destaque: true,
     verificadaEm,
   },
@@ -101,7 +101,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       url: 'https://www.pccomponentes.pt/livro-eletronico-amazon-kindle-scribe-bluetooth-wifi-11-32gb-cinzento-com-stylus-pen',
       linkAfiliado: 'https://www.awin1.com/pclick.php?p=45175126219&a=2950455&m=20983',
     },
-    etiqueta: 'Black Friday Amazon.es',
+    etiqueta: 'Venda direta Amazon.es',
     destaque: true,
     verificadaEm,
   },
@@ -128,7 +128,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       url: 'https://www.pccomponentes.pt/livro-eletronico-amazon-kindle-scribe-colorsoft-wifi-11-64gb-graphite-com-stylus-pen',
       linkAfiliado: 'https://www.awin1.com/pclick.php?p=45776358807&a=2950455&m=20983',
     },
-    etiqueta: 'Black Friday Amazon.es',
+    etiqueta: 'Venda direta Amazon.es',
     verificadaEm,
   },
   {
@@ -145,7 +145,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     preco: '239,99 €',
     referencia: 'PVP recomendado de 269,99 € indicado pela Worten',
-    etiqueta: 'Black Friday Worten',
+    etiqueta: 'Venda direta Worten',
     verificadaEm,
   },
   {
@@ -166,7 +166,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     preco: '239,99 €',
     referencia: 'PVP recomendado de 269,99 € indicado pela Worten',
-    etiqueta: 'Black Friday Worten',
+    etiqueta: 'Venda direta Worten',
     destaque: true,
     verificadaEm,
   },
@@ -351,7 +351,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       alt: 'Auriculares Technics EAH-AZ80 prateados com a caixa de carregamento',
       credito: 'Imagem: Amazon (Creators API)',
     },
-    etiqueta: 'Black Friday Amazon.es',
+    etiqueta: 'Venda direta Amazon.es',
     verificadaEm,
   },
   {

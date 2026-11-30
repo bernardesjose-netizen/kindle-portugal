@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="titulo" font-family="Arial,sans-serif">
+  <title id="titulo">Um envelope de 40 euros. Um livro, uma capa compatível ou uma contribuição para um leitor.</title>
+  <rect width="1200" height="630" rx="8" fill="#eaf0e7"/>
+  <rect width="18" height="630" fill="#467565"/>
+  <text x="65" y="75" font-size="23" fill="#3a6758" font-weight="bold" letter-spacing="3">PRESENTES PARA QUEM LÊ</text>
+  <text x="62" y="161" font-size="70" font-family="Georgia,serif" fill="#213f40">O presente cabe no envelope?</text>
+  <g stroke="#476b5b" stroke-width="3" stroke-linejoin="round">
+    <rect x="73" y="264" width="416" height="249" rx="10" fill="#dce5cf"/>
+    <path d="m74 267 207 152 206-151" fill="#cad7bf"/>
+    <path d="m76 511 141-130m267 130L348 381" fill="none"/>
+  </g>
+  <rect x="190" y="353" width="181" height="68" rx="9" fill="#f9f4e5"/>
+  <text x="280" y="402" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" fill="#284838" font-size="51">40 €</text>
+  <g fill="#264643" font-family="Georgia,serif" font-size="39"><text x="556" y="305">Um livro que quer ler</text><text x="556" y="395">Uma capa para o seu modelo</text><text x="556" y="485">Uma contribuição para o leitor</text></g>
+  <path d="M556 340h577m-577 89h577" stroke="#a4b3a5" stroke-width="2"/>
+  <text x="74" y="581" fill="#4f6159" font-size="26">Conta com os portes e com o dia em que queres entregar a prenda.</text>
+</svg>
