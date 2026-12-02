@@ -20,16 +20,11 @@ Hoje, **quinta-feira, 26 de novembro**, o Kindle grafite de 6 polegadas com 16 G
 
 Na Worten, o grafite tem a referência **9026977**. O roxo, **9026978**, estava hoje aos mesmos 124,99 €. Na Amazon.es consegues escolher o grafite com ou sem publicidade na ficha. Experimenta mudar apenas essa opção e volta a ler o nome completo por cima do preço. Na versão com publicidade, os anúncios aparecem no ecrã de bloqueio. Quem quer oferecer a versão sem publicidade deve comparar esse modelo nas duas lojas. [As duas versões de 6 polegadas no ensaio de The eBook Reader](https://blog.the-ebook-reader.com/2026/10/17/kindle-ube-review-a-plastic-kindle-with-a-lightweight-design/)
 
-import { linkWorten, WORTEN } from '@lib/worten';
 import LinkAmazon from '@components/afiliados/LinkAmazon.astro';
 
 <figure class="not-prose my-6 grid items-center gap-4 rounded-xl border border-marinho-100 bg-creme-50 p-5 sm:grid-cols-[10rem_1fr]">
-  <a href={linkWorten(WORTEN.kindle2026Grafite)} data-afiliado="worten" rel="sponsored nofollow noopener" class="block rounded-lg bg-white p-3">
-    <img width="220" height="220" loading="lazy" decoding="async" src="https://www.worten.pt/i/a909f13373e5ef59c70cbe7e7345729adf706ea1" alt="Kindle grafite de 6 polegadas e 16 GB com publicidade, referência Worten 9026977" class="mx-auto h-36 w-full object-contain" />
-  </a>
-  <figcaption class="text-sm leading-relaxed text-marinho-800">
-    <strong>O mesmo Kindle grafite em duas lojas.</strong> Compara a <a href={linkWorten(WORTEN.kindle2026Grafite)} data-afiliado="worten" rel="sponsored nofollow noopener" class="underline">ficha da Worten</a> com a <LinkAmazon href="https://www.amazon.es/dp/B0G4SHXZNZ">variante com publicidade na Amazon.es</LinkAmazon>. Fotografia da referência 9026977, disponibilizada pela Worten através da Awin.
-  </figcaption>
+  <LinkAmazon href="https://www.amazon.es/dp/B0G4SHXZNZ"><img width="313" height="500" loading="lazy" decoding="async" src="/api/amazon-imagem/B0G4SHXZNZ?site=kindle" alt="Kindle grafite de 6 polegadas e 16 GB com publicidade" class="mx-auto h-36 w-full object-contain" /></LinkAmazon>
+  <figcaption class="text-sm leading-relaxed text-marinho-800">Kindle grafite de 16 GB com publicidade. Em 2 de dezembro, a oferta principal da Worten passou a ser de marketplace. <LinkAmazon href="https://www.amazon.es/dp/B0G4SHXZNZ">Consultar esta variante na Amazon.es</LinkAmazon>. Fotografia da Amazon via Creators API.</figcaption>
 </figure>
 
 ## Confere quem vende e em que estado vem

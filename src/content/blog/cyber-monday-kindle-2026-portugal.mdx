@@ -16,9 +16,10 @@ seo:
   descricao_seo: "A Cyber Monday é a 30 de novembro. Compara o custo total, a variante, o stock e a entrega do Kindle na Amazon.es e na Worten antes de decidir."
 ---
 
+import LinkAmazon from '@components/afiliados/LinkAmazon.astro';
+
 import BotaoAmazon from '@components/afiliados/BotaoAmazon.astro';
 import BotaoWorten from '@components/afiliados/BotaoWorten.astro';
-import { WORTEN } from '@lib/worten';
 
 A Black Friday calha a **27 de novembro de 2026** e a Cyber Monday a **30 de novembro**. A Amazon.es anunciou uma campanha de **19 a 30 de novembro**, com ofertas antecipadas em dispositivos Kindle selecionados desde dia 16. Usa a segunda-feira como uma segunda verificação do preço, da versão e da entrega. O calendário da loja descreve a campanha geral e as fichas mostram as condições de cada artigo. [Comunicado da Amazon.es](https://www.aboutamazon.es/noticias/noticias-de-la-compania/semana-black-friday-amazon-19-30-noviembre-un-millon-ofertas)
 
@@ -34,7 +35,7 @@ O exemplo mais fácil de confundir é o **Kindle 2026 de 6″ e 16 GB em grafite
 
 <div class="not-prose my-5 flex flex-wrap gap-3">
   <BotaoAmazon url="https://www.amazon.es/dp/B0G4SHXZNZ">Ver grafite com publicidade na Amazon.es</BotaoAmazon>
-  <BotaoWorten url={WORTEN.kindle2026Grafite}>Ver grafite com publicidade na Worten</BotaoWorten>
+  <LinkAmazon href="https://www.amazon.es/dp/B0G4SHXZNZ">Ver grafite com publicidade na Amazon.es</LinkAmazon>
 </div>
 
 <p class="not-prose mt-3 text-xs text-marinho-600">Publicidade · Ligações de afiliado</p>

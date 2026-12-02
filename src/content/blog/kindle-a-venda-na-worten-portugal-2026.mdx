@@ -16,9 +16,10 @@ seo:
   descricao_seo: "O Kindle de 6″ de 2026 já se vende na Worten. Preço, versões com e sem publicidade, levantamento em loja e quando compensa a Amazon.es."
 ---
 
+import LinkAmazon from '@components/afiliados/LinkAmazon.astro';
+
 import BotaoWorten from '@components/afiliados/BotaoWorten.astro';
 import BotaoAmazon from '@components/afiliados/BotaoAmazon.astro';
-import { WORTEN } from '@lib/worten';
 
 Durante anos, a resposta a «onde compro um Kindle em Portugal?» foi quase sempre a Amazon.es. Desde **27 de outubro de 2026**, há uma alternativa numa loja portuguesa: a **Worten** passou a vender o **Kindle de 6″ de 2026**, com levantamento em loja e fatura portuguesa. Confirma a variante e o vendedor na ficha antes de encomendar.
 
@@ -38,7 +39,7 @@ A ficha da Worten apresenta o **Amazon Kindle 2026**, ecrã de 6″ a 300 ppi e 
 | Amazon.es | 6″, 16 GB, sem publicidade, em grafite | Consulta a ficha para veres o preço e a entrega. |
 
 <div class="not-prose my-6 flex flex-wrap gap-3">
-  <BotaoWorten url={WORTEN.kindle2026Grafite}>Ver grafite com publicidade na Worten</BotaoWorten>
+  <LinkAmazon href="https://www.amazon.es/dp/B0G4SHXZNZ">Ver grafite com publicidade na Amazon.es</LinkAmazon>
   <BotaoAmazon url="https://www.amazon.es/dp/B0G4SM81G1">Ver roxo ube com publicidade na Amazon.es</BotaoAmazon>
   <BotaoAmazon url="https://www.amazon.es/dp/B0G4SHH6YH">Ver grafite sem publicidade na Amazon.es</BotaoAmazon>
 </div>

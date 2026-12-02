@@ -18,6 +18,8 @@ seo:
   descricao_seo: "Calcula o custo de oferecer um Kindle: leitor, capa compatível, carregador quando necessário, primeira leitura e portes. Com exemplo datado e calculadora."
 ---
 
+import LinkAmazon from '@components/afiliados/LinkAmazon.astro';
+
 import CalculadoraPresenteKindle from '@components/editorial/CalculadoraPresenteKindle.astro';
 import CartaoOfertaBlackFriday2026 from '@components/afiliados/CartaoOfertaBlackFriday2026.astro';
 import BotaoAmazon from '@components/afiliados/BotaoAmazon.astro';
@@ -25,7 +27,7 @@ import { OFERTAS_BLACK_FRIDAY_2026 } from '@lib/ofertas-black-friday-2026';
 
 O custo de oferecer um Kindle começa no leitor e cresce com o que fizer falta a quem o recebe. **Em 18 de novembro de 2026, o Kindle de entrada com publicidade estava a 124,99 € na Worten**, vendido pela própria Worten. Esse é um ponto de partida concreto para fazer a conta; o conjunto depende da capa escolhida, do carregamento que a pessoa já tem e da entrega.
 
-A referência é o **Kindle de 2026, 6 polegadas, 16 GB, grafite, com anúncios no ecrã de bloqueio**, SKU 9026977. A versão sem publicidade da Amazon.es é outra configuração. Compara-as com essa diferença à vista e consulta na Amazon o preço da variante pretendida. [Ficha da Worten consultada](https://www.worten.pt/produtos/amazon-kindle-2026-com-ads-6-16-gb-grafite-9026977)
+A referência é o **Kindle de 2026, 6 polegadas, 16 GB, grafite, com anúncios no ecrã de bloqueio**, SKU 9026977. A versão sem publicidade da Amazon.es é outra configuração. Compara-as com essa diferença à vista e consulta na Amazon o preço da variante pretendida. <LinkAmazon href="https://www.amazon.es/dp/B0G4SHXZNZ">Consultar a variante grafite com publicidade na Amazon.es</LinkAmazon>
 
 ## Primeiro, o que a pessoa já tem
 
@@ -75,7 +77,7 @@ O cartão abaixo corresponde à versão com publicidade da Worten. A alternativa
 
 <div class="not-prose my-7">
  <ul class="grid max-w-md gap-4">
-  {OFERTAS_BLACK_FRIDAY_2026.filter((oferta) => oferta.id === 'kindle-2026-worten').map((oferta) => (
+  {OFERTAS_BLACK_FRIDAY_2026.filter((oferta) => oferta.id === 'kindle-2026-grafite-publicidade').map((oferta) => (
    <CartaoOfertaBlackFriday2026 oferta={{ ...oferta, verificadaEm: '2026-11-18' }} />
   ))}
  </ul>
