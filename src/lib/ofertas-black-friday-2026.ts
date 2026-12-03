@@ -1,7 +1,7 @@
 import { imagemAmazonApi } from './amazon-imagens-api';
 import type { OfertaBlackFriday } from '@lib/black-friday-2026';
 
-const verificadaEm = '2026-12-02';
+const verificadaEm = '2026-12-03';
 
 export const OFERTAS_BLACK_FRIDAY_2026 = [
   {
@@ -82,21 +82,9 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0FC1XB22K',
     imagem: {
-      src: 'https://img.pccomponentes.com/articles/1111/11114947/1433-libro-electronico-amazon-kindle-kindle-scribe-bluetooth-wifi-11-32gb-gris-con-stylus-pen-caracteristicas.jpg',
+      ...imagemAmazonApi('B0FC1XB22K')!,
       alt: 'Kindle Scribe monocromático de 11 polegadas e 32 GB com caneta',
-      credito: 'Imagem disponibilizada pela PcComponentes via Awin',
-      destino: {
-        loja: 'outra',
-        nomeLoja: 'PcComponentes',
-        url: 'https://www.pccomponentes.pt/livro-eletronico-amazon-kindle-scribe-bluetooth-wifi-11-32gb-cinzento-com-stylus-pen',
-        linkAfiliado: 'https://www.awin1.com/pclick.php?p=45175126219&a=2950455&m=20983',
-      },
-    },
-    alternativa: {
-      loja: 'outra',
-      nomeLoja: 'PcComponentes',
-      url: 'https://www.pccomponentes.pt/livro-eletronico-amazon-kindle-scribe-bluetooth-wifi-11-32gb-cinzento-com-stylus-pen',
-      linkAfiliado: 'https://www.awin1.com/pclick.php?p=45175126219&a=2950455&m=20983',
+      credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
@@ -109,21 +97,9 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0FC1K5QZ9',
     imagem: {
-      src: 'https://img.pccomponentes.com/articles/1110/11107419/1430-libro-electronico-amazon-kindle-scribe-colorsoft-wifi-bluetooth-11-64-gb-graphite-con-stylus-pen-caracteristicas.jpg',
+      ...imagemAmazonApi('B0FC1K5QZ9')!,
       alt: 'Kindle Scribe Colorsoft grafite de 11 polegadas e 64 GB com caneta',
-      credito: 'Imagem disponibilizada pela PcComponentes via Awin',
-      destino: {
-        loja: 'outra',
-        nomeLoja: 'PcComponentes',
-        url: 'https://www.pccomponentes.pt/livro-eletronico-amazon-kindle-scribe-colorsoft-wifi-11-64gb-graphite-com-stylus-pen',
-        linkAfiliado: 'https://www.awin1.com/pclick.php?p=45776358807&a=2950455&m=20983',
-      },
-    },
-    alternativa: {
-      loja: 'outra',
-      nomeLoja: 'PcComponentes',
-      url: 'https://www.pccomponentes.pt/livro-eletronico-amazon-kindle-scribe-colorsoft-wifi-11-64gb-graphite-com-stylus-pen',
-      linkAfiliado: 'https://www.awin1.com/pclick.php?p=45776358807&a=2950455&m=20983',
+      credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
     verificadaEm,
@@ -152,8 +128,8 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     url: 'https://www.worten.pt/produtos/kobo-libra-colour-white-8019398',
     alternativa: {
       loja: 'outra',
-      nomeLoja: 'FNAC',
-      url: 'https://www.fnac.pt/Ereader-Kobo-Libra-Colour-Branco-Tablet-eReader/a11823620',
+      nomeLoja: 'Kobo',
+      url: 'https://ereader.kobo.com/pt-pt/products/kobo-libra-colour?variant=42141684760630',
     },
     imagem: {
       src: 'https://www.worten.pt/i/b0bdc89f908d0a9338215a4b85caeba5ca76d3d4',
@@ -288,21 +264,9 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0C4FYH4YM',
     imagem: {
-      src: 'https://img.pccomponentes.com/articles/1079/10790248/1395-belkin-boostcharge-pro-cargador-de-pared-usb-c-con-pd-60w-opiniones.jpg',
+      ...imagemAmazonApi('B0C4FYH4YM')!,
       alt: 'Carregador Belkin de 60 W branco com duas portas USB-C e ficha europeia',
-      credito: 'Imagem disponibilizada pela PcComponentes via Awin',
-      destino: {
-        loja: 'outra',
-        nomeLoja: 'PcComponentes',
-        url: 'https://www.pccomponentes.pt/carregador-de-parede-usb-c-belkin-boostcharge-pro-60w-pd',
-        linkAfiliado: 'https://www.awin1.com/pclick.php?p=36403888154&a=2950455&m=20983',
-      },
-    },
-    alternativa: {
-      loja: 'outra',
-      nomeLoja: 'PcComponentes',
-      url: 'https://www.pccomponentes.pt/carregador-de-parede-usb-c-belkin-boostcharge-pro-60w-pd',
-      linkAfiliado: 'https://www.awin1.com/pclick.php?p=36403888154&a=2950455&m=20983',
+      credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Duas portas USB-C',
     verificadaEm,
@@ -314,21 +278,9 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0CWH4ND6V',
     imagem: {
-      src: 'https://img.pccomponentes.com/articles/1083/10837098/1720-belkin-cargador-de-pared-con-3-puertos-usb-c-y-pps-a-67-w-boostcharge-pro-blanco.jpg',
+      ...imagemAmazonApi('B0CWH4ND6V')!,
       alt: 'Carregador Belkin de 67 W branco com três portas USB-C e ficha europeia',
-      credito: 'Imagem disponibilizada pela PcComponentes via Awin',
-      destino: {
-        loja: 'outra',
-        nomeLoja: 'PcComponentes',
-        url: 'https://www.pccomponentes.pt/belkin-carregador-de-parede-com-3-portas-usb-c-e-pps-a-67-w-boostcharge-pro-branco',
-        linkAfiliado: 'https://www.awin1.com/pclick.php?p=37948376480&a=2950455&m=20983',
-      },
-    },
-    alternativa: {
-      loja: 'outra',
-      nomeLoja: 'PcComponentes',
-      url: 'https://www.pccomponentes.pt/belkin-carregador-de-parede-com-3-portas-usb-c-e-pps-a-67-w-boostcharge-pro-branco',
-      linkAfiliado: 'https://www.awin1.com/pclick.php?p=37948376480&a=2950455&m=20983',
+      credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Três portas USB-C',
     verificadaEm,
