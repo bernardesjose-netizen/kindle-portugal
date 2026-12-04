@@ -1,7 +1,7 @@
 import { imagemAmazonApi } from './amazon-imagens-api';
 import type { OfertaBlackFriday } from '@lib/black-friday-2026';
 
-const verificadaEm = '2026-12-03';
+const verificadaEm = '2026-12-04';
 
 export const OFERTAS_BLACK_FRIDAY_2026 = [
   {
@@ -55,21 +55,9 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0CX8MQF7R',
     imagem: {
-      src: 'https://img.pccomponentes.com/articles/1094/10941143/1991-libro-electronico-705-16gb-usb-tipo-c-wi-fi-5-bluetooth-50-negro-2310mah.jpg',
+      ...imagemAmazonApi('B0CX8MQF7R')!,
       alt: 'Kindle Colorsoft preto de 7 polegadas e 16 GB',
-      credito: 'Imagem disponibilizada pela PcComponentes via Awin',
-      destino: {
-        loja: 'outra',
-        nomeLoja: 'PcComponentes',
-        url: 'https://www.pccomponentes.pt/kindle-colorsoft-e-book-7-05-16gb',
-        linkAfiliado: 'https://www.awin1.com/pclick.php?p=44287954953&a=2950455&m=20983',
-      },
-    },
-    alternativa: {
-      loja: 'outra',
-      nomeLoja: 'PcComponentes',
-      url: 'https://www.pccomponentes.pt/kindle-colorsoft-e-book-7-05-16gb',
-      linkAfiliado: 'https://www.awin1.com/pclick.php?p=44287954953&a=2950455&m=20983',
+      credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,

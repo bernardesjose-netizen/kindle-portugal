@@ -35,6 +35,7 @@ const IMAGENS = {
   B0FGZYTRP1: { largura: 344, altura: 500 },
   B0FDPHPWQY: { largura: 325, altura: 500 },
   B0G4SHH6YH: { largura: 313, altura: 500 },
+  B0CX8MQF7R: { largura: 500, altura: 500 },
   B0CFPWLGF2: { largura: 500, altura: 500 },
   B0CM7ZXQWC: { largura: 500, altura: 500 },
   B0C4LSRTYT: { largura: 500, altura: 500 },

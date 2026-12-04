@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Ficha de identificação de um Kindle</title>
+  <desc id="description">Campos para anotar a família, a edição, o ano ou geração, a fonte da identificação e o acessório que se pretende oferecer.</desc>
+  <rect width="1200" height="630" fill="#20483e"/>
+  <rect x="74" y="46" width="1056" height="540" rx="7" fill="#15392f"/>
+  <rect x="68" y="40" width="1056" height="540" rx="7" fill="#fbf4df"/>
+  <path d="M92 68h1008v484H92z" fill="none" stroke="#b3a78a" stroke-width="2"/>
+  <g fill="#234337">
+    <text x="135" y="157" font-family="Georgia,serif" font-size="66">Qual é o Kindle?</text>
+    <path d="M137 188h916" stroke="#a18053" stroke-width="3"/>
+    <g font-family="Arial,sans-serif" font-size="29">
+      <text x="138" y="252">Família</text><text x="618" y="252">Edição</text>
+      <text x="138" y="365">Ano ou geração</text><text x="618" y="365">Onde confirmaste?</text>
+      <text x="138" y="478">Acessório a conferir</text>
+    </g>
+  </g>
+  <path d="M138 295h391m89 0h432M138 406h391m89 0h432M138 519h912" fill="none" stroke="#918c79" stroke-width="2"/>
+</svg>
