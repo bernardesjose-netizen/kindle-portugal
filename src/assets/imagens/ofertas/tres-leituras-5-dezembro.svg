@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Quando a guerra entra em casa</title>
+  <desc id="desc">Uma janela aberta, um muro e uma estante. Três leituras de Garrett, Afonso Cruz e José Loureiro dos Santos.</desc>
+  <rect width="1200" height="630" fill="#152f3e"/>
+  <g font-family="Arial,sans-serif" fill="#e1c798"><text x="69" y="74" font-size="25" letter-spacing="3">TRÊS EBOOKS</text></g>
+  <text x="65" y="168" fill="#fff5df" font-family="Georgia,serif" font-size="70">Quando a guerra entra em casa</text>
+  <g stroke="#dec496" stroke-width="5" stroke-linejoin="round" fill="none">
+    <path d="M136 421V258h170v163h-170m0-156-44-31v162l44 25m170-156 44-31v162l-44 25m-85-158v153m-80-77h161"/>
+    <path d="M488 425V285l84 27 48-40 84 26v127H488zm0-45h216m-216-41h216m-169 43v43m96-43v43m-46-84v41m72-39v39"/>
+    <path d="M864 424h226m-208-13V280h37v131zm49 0V262h33v149zm48-117 32-9 35 118-33 9z"/>
+  </g>
+  <g fill="#fff5df" font-family="Arial,sans-serif" font-size="31" text-anchor="middle">
+    <text x="220" y="493">Almeida Garrett</text><text x="596" y="493">Afonso Cruz</text><text x="980" y="493">Loureiro dos Santos</text>
+  </g>
+  <path d="M70 539h1060" stroke="#738585" stroke-width="2"/>
+  <text x="69" y="586" fill="#ced4cc" font-family="Arial,sans-serif" font-size="24">Teatro, romance e ensaio · 5 de dezembro de 2026</text>
+</svg>

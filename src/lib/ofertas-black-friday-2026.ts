@@ -17,7 +17,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'kindle-2026-amazon',
@@ -46,7 +46,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'colorsoft-16',
@@ -61,7 +61,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'scribe-2026',
@@ -76,7 +76,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'scribe-colorsoft-2026',
@@ -127,7 +127,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '269,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'sleepcover-libra-colour-preta',
@@ -144,7 +144,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '39,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'sleepcover-clara-preta',
@@ -160,7 +160,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     preco: '29,99 €',
     etiqueta: 'Venda direta Worten',
-    verificadaEm,
+    verificadaEm: '2026-12-05',
   },
   {
     id: 'kobo-clara-bw-preto',

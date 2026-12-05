@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Quanto sobra dos 100 €?</title>
+  <desc id="desc">Capa do Clara e cartão Kobo de 50 euros custam 79,99 euros no total. A capa do Libra Colour e o mesmo cartão custam 89,99 euros antes de portes.</desc>
+  <rect width="1200" height="630" fill="#f3eddf"/>
+  <path d="M66 70h56" stroke="#984a38" stroke-width="8"/>
+  <g fill="#203f3c" font-family="Arial,sans-serif">
+    <text x="146" y="80" font-size="24" letter-spacing="3">PRESENTES PARA QUEM LÊ</text>
+    <text x="64" y="183" font-family="Georgia,serif" font-size="80">Quanto sobra dos 100 €?</text>
+    <text x="68" y="248" font-size="31">Uma capa e 50 € para escolher livros na Kobo</text>
+    <text x="68" y="349" font-size="31" font-weight="bold">Clara BW / Colour</text>
+    <text x="68" y="441" font-size="31" font-weight="bold">Libra Colour</text>
+  </g>
+  <rect x="409" y="307" width="704" height="56" rx="8" fill="#d5ddcf"/>
+  <rect x="409" y="307" width="563" height="56" rx="8" fill="#396a60"/>
+  <rect x="409" y="399" width="704" height="56" rx="8" fill="#d5ddcf"/>
+  <rect x="409" y="399" width="634" height="56" rx="8" fill="#396a60"/>
+  <g fill="#fffdf5" font-size="35" font-family="Arial,sans-serif" font-weight="bold">
+    <text x="434" y="347">79,99 €</text><text x="434" y="439">89,99 €</text>
+  </g>
+  <path d="M69 495h1044" stroke="#c3bfaf" stroke-width="2"/>
+  <g fill="#405650" font-family="Arial,sans-serif" font-size="28">
+    <text x="69" y="550">Margem para portes: 20,01 € no Clara ou 10,01 € no Libra Colour.</text>
+    <text x="69" y="590" font-size="22">Preços consultados em 5 de dezembro de 2026.</text>
+  </g>
+</svg>
