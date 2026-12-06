@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+  <title id="tit">O que ficou da última leitura?</title>
+  <desc id="des">Três pistas para oferecer um livro. Uma voz aponta para O Retorno, o desenho para Balada para Sophie e um lugar real para Ilhas da Ria.</desc>
+  <rect width="1200" height="630" fill="#f3eddf"/>
+  <path d="M56 59h1088m-1088 512h1088" stroke="#9e8c78" stroke-width="2"/>
+  <text x="68" y="156" font-family="Georgia,serif" font-size="68" fill="#2a332e">O que ficou da última leitura?</text>
+  <g stroke="#c3b5a2" stroke-width="2" fill="none">
+    <path d="M420 219v286m365-286v286"/>
+  </g>
+  <g transform="translate(78 249)" fill="none" stroke="#8c3d31" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 14h90v53H52L32 83V67H2z"/><path d="M21 33h51m-51 16h33"/>
+  </g>
+  <g transform="translate(445 249)" fill="none" stroke="#395c50" stroke-width="6" stroke-linejoin="round">
+    <path d="M3 8h90v70H3zM39 8v70m0-31h54"/>
+  </g>
+  <g transform="translate(815 249)" fill="none" stroke="#31546a" stroke-width="6" stroke-linecap="round">
+    <path d="M0 64c16-16 31 16 48 0s32 16 48 0M0 80c16-16 31 16 48 0s32 16 48 0M17 49l28-28 15 14L74 9"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="48" fill="#2a332e">
+    <text x="77" y="411">Uma voz</text>
+    <text x="443" y="411">O desenho</text>
+    <text x="814" y="411">Um lugar real</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="32">
+    <text x="78" y="474" fill="#8c3d31">O Retorno</text>
+    <text x="445" y="474" fill="#395c50">Balada para Sophie</text>
+    <text x="815" y="474" fill="#31546a">Ilhas da Ria</text>
+  </g>
+</svg>

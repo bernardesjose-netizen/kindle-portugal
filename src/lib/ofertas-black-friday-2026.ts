@@ -2,6 +2,8 @@ import { imagemAmazonApi } from './amazon-imagens-api';
 import type { OfertaBlackFriday } from '@lib/black-friday-2026';
 
 const verificadaEm = '2026-12-04';
+const wortenGrafite = { loja: 'worten', url: 'https://www.worten.pt/produtos/amazon-kindle-2026-com-ads-6-16-gb-grafite-9026977' } as const;
+const wortenRoxo = { loja: 'worten', url: 'https://www.worten.pt/produtos/amazon-kindle-2026-com-ads-6-16-gb-roxo-9026978' } as const;
 
 export const OFERTAS_BLACK_FRIDAY_2026 = [
   {
@@ -10,14 +12,33 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     detalhe: '16 GB em grafite, com publicidade no ecrã de bloqueio. Confirma o preço e a entrega da variante antes de comprar.',
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0G4SHXZNZ',
+    alternativa: wortenGrafite,
     imagem: {
-      ...imagemAmazonApi('B0G4SHXZNZ')!,
+      src: 'https://www.worten.pt/i/a909f13373e5ef59c70cbe7e7345729adf706ea1',
       alt: 'Kindle de 6 polegadas de 2026 em grafite, com publicidade',
-      credito: 'Imagem: Amazon (Creators API)',
+      credito: 'Imagem disponibilizada pela Worten via Awin',
+      destino: wortenGrafite,
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm: '2026-12-05',
+    verificadaEm: '2026-12-06',
+  },
+  {
+    id: 'kindle-2026-roxo-publicidade',
+    nome: 'Kindle 2026 de 6″ em roxo, com publicidade',
+    detalhe: 'O acabamento roxo ube distingue esta versão de 16 GB do leitor grafite. Ambas têm publicidade no ecrã de bloqueio.',
+    loja: 'amazon',
+    url: 'https://www.amazon.es/dp/B0G4SM81G1',
+    alternativa: wortenRoxo,
+    imagem: {
+      src: 'https://www.worten.pt/i/36e17c8483ad39e641208ca5e76973459aff8d11',
+      alt: 'Kindle de 6 polegadas de 2026 em roxo ube, com publicidade',
+      credito: 'Imagem disponibilizada pela Worten via Awin',
+      destino: wortenRoxo,
+    },
+    etiqueta: 'Venda direta Amazon.es',
+    destaque: true,
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'kindle-2026-amazon',
@@ -45,8 +66,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    destaque: true,
-    verificadaEm: '2026-12-05',
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'colorsoft-16',
@@ -60,8 +80,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    destaque: true,
-    verificadaEm: '2026-12-05',
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'scribe-2026',
@@ -75,8 +94,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    destaque: true,
-    verificadaEm: '2026-12-05',
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'scribe-colorsoft-2026',
@@ -127,7 +145,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '269,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-05',
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'sleepcover-libra-colour-preta',
@@ -144,7 +162,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '39,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-05',
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'sleepcover-clara-preta',
@@ -160,7 +178,8 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     preco: '29,99 €',
     etiqueta: 'Venda direta Worten',
-    verificadaEm: '2026-12-05',
+    destaque: true,
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'kobo-clara-bw-preto',
@@ -176,7 +195,8 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     preco: '169,99 €',
     etiqueta: 'Venda direta Worten',
-    verificadaEm,
+    destaque: true,
+    verificadaEm: '2026-12-06',
   },
   {
     id: 'pocketbook-verse-pro',
