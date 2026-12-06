@@ -4,7 +4,7 @@
  * Pedido conforme scripts/testar-creators-api.mjs e documentação oficial:
  * https://affiliate-program.amazon.com/creatorsapi/docs/en-us/get-started/using-curl
  * https://affiliate-program.amazon.com/creatorsapi/docs/en-us/api-reference/resources/images
- * Cache só do URL por 1 hora (limite contratual: 24 horas):
+ * Cache só do URL por até 20 horas (limite contratual: 24 horas):
  * https://afiliados.amazon.es/help/operating/policies
  * Ao integrar, a imagem deve ligar à página Amazon do mesmo ASIN e site/tag.
  */
@@ -55,7 +55,8 @@ type Site = keyof typeof TAGS;
 const TOKEN_URL = 'https://api.amazon.co.uk/auth/o2/token';
 const ITEMS_URL = 'https://creatorsapi.amazon/catalog/v1/getItems';
 const MARKETPLACE = 'www.amazon.es';
-const URL_TTL_SECONDS = 3600;
+const URL_TTL_SECONDS = 20 * 60 * 60;
+const SEM_IMAGEM_TTL_SECONDS = 2 * 60;
 const PRODUCT_ORIGINS = new Set(['https://mochiladeemergencia.pt', 'https://kindleportugal.com']);
 
 // Estado efémero do isolate: não vai para Cache API, disco, resposta ou logs.
@@ -256,10 +257,12 @@ async function loadBatch(clientId: string, clientSecret: string, site: Site, ori
     if (!item?.asin || !batch.includes(item.asin)) continue;
     const detailPageURL = productUrl(item.detailPageURL, item.asin, site);
     if (!detailPageURL) continue;
+    const image = imageUrl(item.images?.primary?.large?.url);
+    const ttl = image ? URL_TTL_SECONDS : SEM_IMAGEM_TTL_SECONDS;
     products[item.asin] = {
-     imageUrl: imageUrl(item.images?.primary?.large?.url),
+     imageUrl: image,
      detailPageURL,
-     expiresAt: Date.now() + URL_TTL_SECONDS * 1000,
+     expiresAt: Date.now() + ttl * 1000,
     };
    }
   }
@@ -271,7 +274,7 @@ async function loadBatch(clientId: string, clientSecret: string, site: Site, ori
     cacheKey(origin, asin, site),
     new Response(JSON.stringify(product), { headers: {
      'Content-Type': 'application/json',
-     'Cache-Control': `max-age=${URL_TTL_SECONDS}`,
+     'Cache-Control': `max-age=${Math.max(0, Math.floor((product.expiresAt - Date.now()) / 1000))}`,
      'X-Robots-Tag': 'noindex, nofollow',
     } }),
    ).catch(() => undefined)));
