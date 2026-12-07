@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+  <title id="tit">A justiça e as versões dos outros</title>
+  <desc id="des">Três modos de ler. Uma confissão no policial, os relatos de uma família no romance e o tempo de um processo no ensaio.</desc>
+  <rect width="1200" height="630" fill="#16292c"/>
+  <path d="M75 80h1050M75 535h1050" stroke="#718884" stroke-width="2"/>
+  <text x="77" y="185" fill="#f3edda" font-family="Georgia,serif" font-size="63">A justiça e as versões dos outros</text>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M82 293h106v58h-46l-27 21v-21H82zM101 314h66" stroke="#e3ac87"/>
+    <g stroke="#a9c7bc">
+      <path d="M444 288h96M444 307h75M469 334h89M469 353h73M444 379h96"/>
+    </g>
+    <g stroke="#d6b869">
+      <circle cx="874" cy="331" r="48"/><path d="M874 301v31l22 10"/>
+    </g>
+  </g>
+  <g fill="#f3edda" font-family="Georgia,serif" font-size="41">
+    <text x="78" y="456">Uma confissão</text>
+    <text x="441" y="456">Vários relatos</text>
+    <text x="823" y="456">Uma espera</text>
+  </g>
+</svg>

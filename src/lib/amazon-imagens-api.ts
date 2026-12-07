@@ -1,5 +1,8 @@
 /** Imagens autorizadas pela Creators API. Não guardar os bytes da fotografia. */
 const IMAGENS = {
+  B09NL1CVXJ: { largura: 326, altura: 500 },
+  B009AT80L8: { largura: 345, altura: 500 },
+  B01DA0YBMO: { largura: 318, altura: 500 },
   B07GZYZ2T2: { largura: 334, altura: 500 },
   B09RSTD97N: { largura: 319, altura: 500 },
   B01DA0Y6P6: { largura: 318, altura: 500 },
