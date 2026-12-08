@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+  <title id="tit">Três leituras para as férias de Natal</title>
+  <desc id="des">Sophia de Mello Breyner Andresen e a viagem, Teolinda Gersão e a memória de Lisboa, Djaimilia Pereira de Almeida e a relação entre pai e filho.</desc>
+  <rect width="1200" height="630" fill="#efe9d9"/>
+  <g stroke="#c3b59b" stroke-width="2"><path d="M66 74h1068M66 235h1068M66 400h1068M66 563h1068"/></g>
+  <g transform="translate(78 112)" stroke="#854c39" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 67 31 16l25 51H5m27-16v36M59 68l17-37 18 37H59m17-10v29"/>
+  </g>
+  <g transform="translate(77 281)" stroke="#576d59" stroke-width="5" fill="none" stroke-linejoin="round">
+    <path d="M4 68h92M9 65V29l22-12 22 12v36m0-14 17-11 20 11v17M20 39h9m8 0h8M23 53h15"/>
+  </g>
+  <g transform="translate(77 448)" stroke="#335a69" stroke-width="5" fill="none" stroke-linejoin="round">
+    <path d="M4 14h91v64H4zM5 16l44 34 44-34m-87 60 31-31m56 31-31-31"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="46" fill="#25342c">
+    <text x="211" y="146">Sophia de Mello Breyner Andresen</text>
+    <text x="211" y="311">Teolinda Gersão</text>
+    <text x="211" y="476">Djaimilia Pereira de Almeida</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="32">
+    <text x="212" y="196" fill="#854c39">O Cavaleiro da Dinamarca</text>
+    <text x="212" y="361" fill="#465a47">A Cidade de Ulisses</text>
+    <text x="212" y="526" fill="#335a69">Luanda, Lisboa, Paraíso</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+  <title id="tit">O que fica à vista quando amplias a página?</title>
+  <desc id="des">A ilustração da esquerda inclui a ave, a água e a legenda da margem. O recorte ampliado da direita mostra o olho e o bico da mesma ave.</desc>
+  <defs>
+    <g id="paisagem">
+      <rect width="460" height="294" fill="#ede6cf"/>
+      <path d="M0 140q72-54 147-21 73-36 154-15 86-44 159-17v154H0z" fill="#bdad83"/>
+      <path d="M0 156c97-39 167-27 228 3 81 39 166-48 232-44v179H0z" fill="#8cafaa"/>
+      <path d="M0 198q77-35 133-21t134 16q68-3 193-28" fill="none" stroke="#d1d9bf" stroke-width="5"/>
+      <path d="m146 242 16-43 29-19m-24 64 18-51 26-10" fill="none" stroke="#744e36" stroke-width="4" stroke-linecap="round"/>
+      <path d="M96 193c19-20 49-41 64-48 22-10 42-9 61-1l16-33c5-14 17-22 29-18 15 5 19 17 10 26-5 5-12 5-18 2-9 16-13 43-25 55-16 17-44 25-71 22-25-3-39 0-66-5z" fill="#f3eedb" stroke="#344c49" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M111 189q49-49 90-35-23 32-64 39" fill="#728984"/>
+      <path d="m280 103 43 2-44 10z" fill="#925b32"/>
+      <circle cx="266" cy="104" r="3.1" fill="#253c3c"/>
+      <path d="m27 209 5-36m2 32 17-25m-13 22 2-36m353 16-2-29m6 31 10-24" stroke="#5d7762" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <clipPath id="recorte"><rect x="650" y="160" width="478" height="293" rx="8"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="#233e42"/>
+  <text x="65" y="99" fill="#faf2df" font-family="Georgia,serif" font-size="57">Primeiro a página, depois o pormenor</text>
+  <rect x="62" y="148" width="483" height="391" rx="10" fill="#f3eedf"/>
+  <rect x="638" y="148" width="502" height="391" rx="10" fill="#f3eedf"/>
+  <use href="#paisagem" x="73" y="160"/>
+  <g clip-path="url(#recorte)"><use href="#paisagem" transform="translate(170 8) scale(2.85)"/></g>
+  <path d="M566 330h50m-15-14 16 14-16 14" stroke="#d8bb81" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#283d38" font-family="Arial,sans-serif" font-size="31">
+    <text x="88" y="505">Aves junto à margem</text>
+    <text x="664" y="505">Pormenor ampliado</text>
+  </g>
+</svg>
