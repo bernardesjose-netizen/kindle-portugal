@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+<title id="tit">De portas fechadas</title><desc id="des">Três portas numeradas identificam O Elevador, O Primo Basílio e o ensaio sobre a sociedade de consumo portuguesa.</desc>
+<rect width="1200" height="630" fill="#20312f"/><text x="65" y="120" font-family="Georgia,serif" font-size="66" fill="#f3ebd7">De portas fechadas</text>
+<path d="M65 165h1069M65 493h1069" stroke="#79847a" stroke-width="2"/>
+<g fill="none" stroke-width="5" stroke-linejoin="round"><g stroke="#c7a670"><path d="M139 441V237h179v204M152 436V252h153v184M228 253v182"/><path d="M212 224h32"/></g><g stroke="#ba8d78"><path d="M499 441V238h178v203M514 441V253h148v188M536 275h104v63H536zm0 88h104v57H536z"/><circle cx="642" cy="351" r="3" fill="#ba8d78"/></g><g stroke="#a7b3a5"><path d="M863 440V238h178v202M877 438V252h150v186M890 271h123v96H890zm0 120h120M953 270v95"/><path d="M894 353l29-28 33 28 24-19 29 20" /></g></g>
+<g font-family="Georgia,serif" font-size="23" text-anchor="middle" fill="#e7d7a6"><text x="228" y="211">I</text><text x="588" y="211">II</text><text x="952" y="211">III</text></g>
+<g font-family="Georgia,serif" text-anchor="middle" fill="#f3ebd7" font-size="31"><text x="230" y="550">Filipa Fonseca Silva</text><text x="588" y="550">Eça de Queirós</text><text x="952" y="550">Mário Beja Santos</text></g>
+</svg>

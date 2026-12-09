@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+<title id="tit">O sofá e a mesa de cabeceira</title><desc id="des">No sofá, compara a distância horizontal e a altura do ecrã. Na mesa, mede a espessura onde a pinça aperta e a folga por baixo.</desc>
+<rect width="1200" height="630" fill="#ece6d8"/><path d="M66 110h1068M600 150v395M66 550h1068" fill="none" stroke="#ada38e" stroke-width="2"/>
+<g font-family="Georgia, serif" fill="#373c30"><text x="66" y="84" font-size="49">Uma fita métrica, dois lugares</text><text x="67" y="180" font-size="38">Ao lado do sofá</text><text x="655" y="180" font-size="38">Na mesa de cabeceira</text></g>
+<g fill="none" stroke="#4d6452" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M80 420v-96q0-24 23-22l35 7 11 61h91q26 0 29 23v30H80zm-1 6v21m180-21v21M366 348h145m-127 0v92m106-92v92"/><path d="m245 300 26-61 47 20-26 61z" fill="#7e8f74"/><path d="M701 311h338v25H701zm24 27v114m282-114v114m-243-70h185v-42H764m65 17h45"/></g>
+<g fill="none" stroke="#a25138" stroke-width="4" stroke-linecap="round"><path d="M286 216h115m-111-6-6 6 6 6m104-12 6 6-6 6M402 237v98m-6-90 6-7 6 7m-12 82 6 7 6-7M1071 311v25m-7-25h14m-14 25h14"/><path d="M708 326h-20v53h30m-13-10v20"/></g><g font-family="Arial, sans-serif" fill="#373c30" font-size="23"><text x="68" y="498">Distância até ao ecrã e diferença de altura</text><text x="653" y="498">Espessura do tampo e espaço para apertar</text></g>
+</svg>
