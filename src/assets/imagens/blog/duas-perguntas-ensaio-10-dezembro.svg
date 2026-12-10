@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+<title id="tit">Duas perguntas para uma tarde de leitura</title>
+<desc id="des">Sobre a Leitura, de Marcel Proust, 64 páginas na edição Relógio D’Água. O Lixo em Portugal, de Andreia Barbosa, 120 páginas na edição em papel da Fundação Francisco Manuel dos Santos.</desc>
+<rect width="1200" height="630" fill="#efe9d9"/>
+<path d="M66 70h1068M66 535h1068" fill="none" stroke="#a5997d" stroke-width="2"/>
+<text x="65" y="146" font-size="54" font-family="Georgia, serif" fill="#303e32">Com que pergunta abres o livro?</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#7e5c46" stroke-width="5"><path d="M94 237c45-9 85-4 110 17 29-20 66-26 108-19v125c-35-8-72-4-108 18-38-22-75-26-110-18z"/><path d="M204 254v123m-91-109c23-2 42 1 61 10m-61 20c22-2 43 2 61 10m56-31c19-7 39-12 59-11"/></g>
+<g stroke="#49665a" stroke-width="5"><path d="m699 265 96-35 93 35-96 37zm0 0v77l93 37 96-37v-77m-96 38v75m-43-133 87 36"/><path d="m835 224 14-13m-9 25 21-1"/></g></g>
+<g fill="#313c30" font-size="35" font-family="Georgia, serif"><text x="75" y="440">O que ficou daquela tarde?</text><text x="677" y="440">Para onde vai esta caixa?</text></g>
+<g fill="#5a574c" font-size="25" font-family="Arial, sans-serif"><text x="76" y="491">Marcel Proust · 64 páginas em papel</text><text x="678" y="491">Andreia Barbosa · 120 páginas em papel</text></g>
+</svg>

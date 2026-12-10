@@ -21,7 +21,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'kindle-2026-roxo-publicidade',
@@ -38,7 +38,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'kindle-2026-amazon',
@@ -66,7 +66,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'colorsoft-16',
@@ -80,7 +80,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'scribe-2026',
@@ -94,7 +94,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'scribe-colorsoft-2026',
@@ -145,7 +145,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '269,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'sleepcover-libra-colour-preta',
@@ -162,7 +162,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '39,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'sleepcover-clara-preta',
@@ -179,7 +179,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '29,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'kobo-clara-bw-preto',
@@ -193,10 +193,10 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       alt: 'Kobo Clara BW preto de 6 polegadas e 16 GB',
       credito: 'Imagem disponibilizada pela Worten via Awin',
     },
-    preco: '169,99 €',
+    preco: '149,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-09',
+    verificadaEm: '2026-12-10',
   },
   {
     id: 'pocketbook-verse-pro',
