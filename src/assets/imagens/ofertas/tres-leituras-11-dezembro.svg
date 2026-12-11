@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+<title id="tit">Papéis, provas e pistas</title><desc id="des">Um dossier para João Tordo, uma mensagem para José Rodrigues dos Santos e um jornal para Rui Frias.</desc>
+<rect width="1200" height="630" fill="#213436"/><text x="66" y="125" font-family="Georgia,serif" font-size="67" fill="#eee5d2">Papéis, provas e pistas</text><path d="M65 172h1070M65 462h1070" stroke="#839993" stroke-width="2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"><g stroke="#c89d6e"><path d="M116 359V257h69l16 16h100v86H116zm4-73h179M150 306h86m-86 21h65"/></g><g stroke="#acc1af"><path d="M495 261h154v102H495zm5 6 73 54 71-54m-143 89 47-49m46 4 47 45"/></g><g stroke="#c9958f"><path d="M875 252h151v117H858v-97h17zm0 20v84m17-78h119m-119 21h49v44h-49zm66 0h52m-52 21h52m-52 23h40"/></g></g>
+<g font-family="Georgia,serif" text-anchor="middle" fill="#eee5d2" font-size="30"><text x="207" y="520">João Tordo</text><text x="572" y="520">José Rodrigues dos Santos</text><text x="949" y="520">Rui Frias</text></g>
+</svg>

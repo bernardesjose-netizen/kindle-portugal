@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit des">
+<title id="tit">Dois Kindle para viajar</title>
+<desc id="des">Os contornos exteriores dos dois aparelhos estão à mesma escala. O Kindle de 6 polegadas mede 152,8 por 108 milímetros e pesa 140 gramas. O Paperwhite de 7 polegadas mede 174,7 por 126,8 milímetros e pesa 204 gramas.</desc>
+<rect width="1200" height="630" fill="#eee7d8"/><path d="M65 70h1070M65 552h1070" stroke="#b19c84" stroke-width="2"/>
+<text x="65" y="147" font-family="Georgia,serif" font-size="57" fill="#423c32">Quanto espaço ocupa na mala?</text>
+<g fill="none" stroke-width="5"><rect x="96" y="241" width="172.8" height="244.48" rx="8" stroke="#617867"/><rect x="670" y="206" width="202.88" height="279.52" rx="9" stroke="#87624b"/></g>
+<g fill="#36463b" text-anchor="middle" font-family="Georgia,serif" font-size="52"><text x="182" y="381">6″</text><text x="771" y="363">7″</text></g>
+<g fill="#423c32" font-family="Arial,sans-serif" font-size="27"><text x="299" y="322">Kindle</text><text x="299" y="371">140 g</text><text x="903" y="322">Paperwhite</text><text x="903" y="371">204 g</text></g>
+<text x="66" y="594" font-family="Arial,sans-serif" font-size="20" fill="#635c51">Contorno exterior à mesma escala · pesos sem capa · modelos de 2026</text>
+</svg>
