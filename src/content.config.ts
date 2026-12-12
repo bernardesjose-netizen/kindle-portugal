@@ -189,6 +189,7 @@ const blog = defineCollection({
       data_revisao: z.coerce.date().optional(),
       imagem_hero: image().optional(),
       imagem_hero_alt: z.string().optional(),
+      imagem_hero_legenda: z.string().optional(),
       capa_livro: z.object({
         titulo: z.string().min(1),
         asin: asinKindle,

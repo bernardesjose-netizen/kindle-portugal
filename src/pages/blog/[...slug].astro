@@ -101,6 +101,7 @@ const hero = capa || d.capa_livro ? undefined : heroPorPost[artigo.id];
         loading="eager"
         fetchpriority="high"
       />
+      {d.imagem_hero_legenda && <figcaption class="px-4 py-2 text-sm text-marinho-600">{d.imagem_hero_legenda}</figcaption>}
     </figure>
   )}
   <Content />
