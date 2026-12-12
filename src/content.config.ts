@@ -248,10 +248,7 @@ const produtoEstrela = z.object({
   imagem_worten: z.string().url().optional(),
   /** Loja onde o preço foi verificado e onde aponta o botão principal. */
   loja: z.enum(['amazon', 'worten', 'wook']),
-  asin: z
-    .string()
-    .regex(/^B0[A-Z0-9]{8}$/, 'ASIN inválido (deve começar por B0 e ter 10 caracteres)')
-    .optional(),
+  asin: z.union([asinKindle, z.string().regex(/^\d{9}[\dX]$/)]).optional(),
   /** URL do produto na Worten (obrigatório quando loja = worten). */
   url_worten: z.string().url().optional(),
   /** URL do produto na Wook (o a_aid é acrescentado pelo componente). */

@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <title>Revistas antigas em formato digital</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Como chegar à reportagem da exposição de arte</title>
+  <desc id="desc">Ilustração Portuguesa, segunda série, número 45 de 31 de dezembro de 1906. A terceira página do PDF mostra a reportagem. Esquema original.</desc>
   <defs>
-    <linearGradient id="fundo" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0b111a"/><stop offset="1" stop-color="#142b49"/>
-    </linearGradient>
-    <radialGradient id="luz">
-      <stop stop-color="#edc28b" stop-opacity=".23"/><stop offset="1" stop-color="#edc28b" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="grelha" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#718278" stroke-opacity=".16"/></pattern>
+    <g id="texto" fill="#776e58"><rect width="56" height="2"/><rect y="6" width="49" height="2"/><rect y="12" width="55" height="2"/><rect y="18" width="47" height="2"/><rect y="24" width="54" height="2"/><rect y="30" width="49" height="2"/></g>
   </defs>
-  <rect width="1200" height="630" fill="url(#fundo)"/>
-  <ellipse cx="952" cy="288" rx="420" ry="390" fill="url(#luz)"/>
-  <path d="M104 501h1000" stroke="#fefbf5" opacity=".25"/>
-  <path d="M104 149h57" stroke="#edc28b" stroke-width="3"/>
-  <text x="175" y="156" fill="#edc28b" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">BLOG</text>
-  <text x="104" y="282" fill="#fefbf5" font-family="Georgia,serif" font-size="72" font-weight="bold">Revistas antigas</text>
-  <text x="104" y="376" fill="#edc28b" font-family="Georgia,serif" font-size="68" font-weight="bold">em formato digital</text>
-  <g transform="translate(788 172) scale(.96)" fill="none" stroke="#edc28b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M52 47h184v165H52zM44 63v160h181M64 77h155m-155 27h155m-155 23h42m-42 19h42m-42 19h42m-42 19h42"/><rect x="125" y="122" width="92" height="63" rx="4"/><path d="m129 181 23-24 17 15 17-24 27 33"/></g>
-  <text x="104" y="555" fill="#cfe1f3" font-family="Arial,sans-serif" font-size="21" letter-spacing="2">KINDLE PORTUGAL</text>
-  <path d="M0 626h1200v4H0z" fill="#edc28b"/>
+  <rect width="1200" height="630" fill="#1e3832"/><rect width="1200" height="630" fill="url(#grelha)"/>
+  <g font-family="Georgia,serif"><text x="70" y="106" fill="#fff5da" font-size="58">Da capa à reportagem</text></g>
+  <text x="72" y="155" font-family="Arial,sans-serif" fill="#d0d5bd" font-size="26">Ilustração Portuguesa  ·  2.ª série  ·  n.º 45  ·  31 de dezembro de 1906</text>
+  <g transform="translate(145 207)"><rect x="7" y="8" width="204" height="258" rx="3" fill="#142820"/><rect width="204" height="258" rx="3" fill="#ece3cd"/><rect x="16" y="16" width="172" height="226" fill="none" stroke="#ac9a70" stroke-width="2"/><text x="102" y="67" text-anchor="middle" fill="#3c4232" font-family="Georgia,serif" font-size="25">Ilustração</text><text x="102" y="95" text-anchor="middle" fill="#3c4232" font-family="Georgia,serif" font-size="25">Portuguesa</text><path d="M48 117h108" stroke="#ac9a70" stroke-width="2"/><use href="#texto" transform="translate(60 145) scale(1.6 1.4)"/></g>
+  <g transform="translate(488 207)"><rect x="7" y="8" width="204" height="258" rx="3" fill="#142820"/><rect width="204" height="258" rx="3" fill="#f2ead5"/><g fill="none" stroke="#988a69" stroke-width="2"><rect x="15" y="18" width="174" height="70"/><rect x="15" y="97" width="80" height="62"/><rect x="104" y="97" width="85" height="62"/><rect x="15" y="168" width="174" height="71"/></g><g fill="#6c725a"><rect x="41" y="39" width="120" height="7"/><rect x="59" y="55" width="89" height="4"/><use href="#texto" x="30" y="111"/><use href="#texto" x="121" y="111"/><rect x="44" y="195" width="116" height="6"/></g></g>
+  <g transform="translate(833 207)"><rect x="7" y="8" width="204" height="258" rx="3" fill="#142820"/><rect width="204" height="258" rx="3" fill="#f6ecd2"/><g fill="#b9ac89" stroke="#7c775d" stroke-width="2"><rect x="96" y="51" width="88" height="52"/><rect x="48" y="112" width="102" height="52"/><rect x="17" y="175" width="92" height="54"/></g><g fill="#303f33" font-family="Georgia,serif"><text x="19" y="34" font-size="15">Exposição de arte</text></g><use href="#texto" x="18" y="63"/><use href="#texto" x="122" y="189"/></g>
+  <g fill="#f5ecd4" text-anchor="middle" font-family="Arial,sans-serif" font-size="23"><text x="247" y="515">1 · Capa</text><text x="590" y="515">2 · Anúncios</text><text x="935" y="515">3 · Reportagem</text></g>
+  <path d="M363 336h98m-12-10 12 10-12 10m257-10h98m-12-10 12 10-12 10" fill="none" stroke="#c89964" stroke-width="3"/><text x="70" y="588" fill="#d0d5bd" font-size="22" font-family="Arial,sans-serif">Localização no ficheiro PDF  ·  3 de 36 páginas</text>
 </svg>
