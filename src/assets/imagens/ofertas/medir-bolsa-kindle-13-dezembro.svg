@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="tit desc">
+  <title id="tit">A altura, a largura e a espessura contam</title>
+  <desc id="desc">Bolsa com interior de referência 190 por 140 por 15 milímetros. Capa fechada 155,9 por 113,9 por 12,27 milímetros. A espessura disponível difere em apenas 2,73 milímetros.</desc>
+  <defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#688691" stroke-opacity=".22"/></pattern></defs>
+  <rect width="1200" height="630" fill="#163340"/><rect width="1200" height="630" fill="url(#grid)"/>
+  <text x="60" y="93" fill="#f3edda" font-family="Georgia,serif" font-size="54">Cabe na bolsa com a capa posta?</text>
+  <g font-family="Arial,sans-serif"><text x="62" y="143" fill="#cad9d6" font-size="25">Medidas de catálogo em milímetros · MoKo rosa e capa Kindle grafite</text>
+    <g transform="translate(134 195)"><rect width="251" height="341" rx="26" fill="#c47e86" stroke="#e8b3af" stroke-width="4"/><rect x="23.4" y="30.6" width="204.2" height="279.8" rx="14" fill="#414b4a" stroke="#f6edda" stroke-width="3"/><path d="M40 43V290" stroke="#6b7570" stroke-width="4"/><text x="126" y="143" text-anchor="middle" fill="#f3edda" font-size="24">Capa fechada</text><text x="126" y="181" text-anchor="middle" fill="#f3edda" font-size="22">155,9 × 113,9</text><path d="M0 356h251m-251-6v12m251-12v12" fill="none" stroke="#e8b3af" stroke-width="3"/><text x="126" y="390" text-anchor="middle" fill="#eecebe" font-size="22">Interior 190 × 140</text></g>
+    <text x="515" y="239" font-size="33" fill="#f3edda">Mede de lado, com a pega incluída.</text>
+    <rect x="515" y="289" width="496" height="29" rx="8" fill="#c47e86"/><text x="515" y="353" font-size="23" fill="#f3edda">15 mm de espaço interior</text>
+    <rect x="515" y="395" width="406" height="24" rx="7" fill="#687572" stroke="#d4d7c8" stroke-width="2"/><text x="515" y="454" font-size="23" fill="#f3edda">12,27 mm de capa fechada</text>
+    <text x="515" y="533" font-family="Georgia,serif" fill="#f6c79c" font-size="43">Folga de 2,73 mm</text>
+    <text x="515" y="573" fill="#cbd8d4" font-size="21">A abertura do fecho também limita a passagem.</text>
+  </g>
+</svg>
