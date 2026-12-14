@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Do adaptador ao Kindle</title>
+  <desc id="desc">Três verificações. Ler a saída indicada no adaptador, comparar as duas pontas do cabo e identificar a entrada do leitor.</desc>
+  <rect width="1200" height="630" fill="#efe9dc"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#fffdf8"/>
+  <g fill="#203647" font-family="Georgia, serif">
+    <text x="78" y="141" font-size="54">Do adaptador ao Kindle</text>
+  </g>
+  <g stroke="#c3b9a2" stroke-width="2"><path d="M78 182H1122"/><path d="M414 223V498M791 223V498"/></g>
+  <g stroke="#244b4a" stroke-width="6" stroke-linejoin="round" fill="none">
+    <rect x="160" y="268" width="140" height="80" rx="20" fill="#dbe6dd"/><path d="M184 268v-30m24 30v-30"/><rect x="239" y="296" width="37" height="15" rx="7"/>
+    <path d="M513 276v28c0 52 50 69 89 36l34-29c29-25 55-17 55 18v12"/>
+    <rect x="501" y="252" width="24" height="30" rx="5" fill="#dbe6dd"/><path d="M506 252v-13h14v13"/>
+    <rect x="679" y="334" width="24" height="28" rx="5" fill="#dbe6dd"/><path d="M684 362v10h14v-10"/>
+    <rect x="901" y="228" width="122" height="150" rx="14" fill="#dbe6dd"/><rect x="914" y="242" width="96" height="111" rx="3" fill="#fffdf8"/><path d="M930 265h63m-63 13h63m-63 13h48"/><path d="M948 368h29"/>
+  </g>
+  <g fill="#203647" text-anchor="middle" font-family="Georgia, serif" font-size="35"><text x="232" y="435">Adaptador</text><text x="602" y="435">Cabo</text><text x="962" y="435">Leitor</text></g>
+  <g fill="#42585c" text-anchor="middle" font-family="Arial, sans-serif" font-size="22"><text x="232" y="474">Lê a linha «Output»</text><text x="602" y="474">Confere as duas pontas</text><text x="962" y="474">Identifica a entrada</text></g>
+  <path d="M78 535H1122" stroke="#c3b9a2" stroke-width="2"/>
+</svg>
