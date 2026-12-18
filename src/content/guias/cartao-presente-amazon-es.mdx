@@ -17,13 +17,11 @@ seo:
 ---
 
 import BotaoAmazon from '@components/afiliados/BotaoAmazon.astro';
-import DisclosureBanner from '@components/afiliados/DisclosureBanner.astro';
 
 Se a prenda de Natal já não chega a tempo, não precisas de escolher outro produto à pressa. Podes oferecer um **cartão-presente digital da Amazon.es**: o código é enviado por email e quem o recebe escolhe o que comprar entre os produtos elegíveis. O cartão não precisa de portes; os produtos comprados depois continuam sujeitos às condições de entrega da loja.
 
-<div class="not-prose my-6 space-y-3">
-  <BotaoAmazon url="https://www.amazon.es/Cheques-Regalo-Amazon-es-mail-Amazon/dp/B07SS5PFJK/" etiqueta="Comprar cartão-presente digital na Amazon.es" />
-  <DisclosureBanner variante="compacta" redes="Amazon" />
+<div class="not-prose my-6">
+  <a href="#comprar-cartao" class="btn-secundario px-5 py-2.5 text-sm">Ir para a opção de compra <span aria-hidden="true">↓</span></a>
 </div>
 
 ## Como enviar o cartão-presente
@@ -34,10 +32,17 @@ Se a prenda de Natal já não chega a tempo, não precisas de escolher outro pro
 
 ## Em que loja é que se pode usar?
 
-O cartão-presente da **Amazon.es** destina-se a compras elegíveis na loja espanhola. Não o compres a pensar em transferir o saldo para outra loja Amazon, como a britânica ou a norte-americana. Confirma com a pessoa que ela usa a Amazon.es antes de pagar. A [Amazon explica em que lojas se podem usar os cartões](https://pay.amazon.es/help/201754650).
+O cartão-presente da **Amazon.es** destina-se a compras elegíveis na loja espanhola. Não o compres a pensar em transferir o saldo para outra loja Amazon, como a britânica ou a norte-americana. Confirma com a pessoa que ela usa a Amazon.es antes de pagar. A <a href="https://pay.amazon.es/help/201754650">Amazon explica em que lojas se podem usar os cartões</a>.
 
 ## E se a prenda for para comprar ebooks Kindle?
 
 O cartão não oferece um ebook específico. Antes de o comprares para esse fim, confirma que a pessoa usa a **Loja Kindle da Amazon.es** e que o título pretendido está disponível para o país ou região da conta. Não assumas que o saldo funciona noutra loja Kindle. Se tens um livro em mente, procurar primeiro a edição digital que a pessoa consegue comprar é mais seguro do que decidir só pela capa. Vê também o [guia de compra de um Kindle em Portugal](/guias/comprar-kindle-em-portugal).
 
 Se o email não aparecer, confirma o endereço no pedido, consulta o estado da entrega na tua conta e pede à pessoa que veja o spam. Não publiques nem partilhes o código fora da conversa com quem recebe a prenda.
+
+
+<section id="comprar-cartao" class="not-prose mt-8 scroll-mt-24 rounded-xl border border-marca-200 bg-creme-50 p-5" aria-labelledby="titulo-comprar-cartao">
+  <h2 id="titulo-comprar-cartao" class="mb-2 text-xl font-bold text-marinho-900">Onde comprar o cartão digital</h2>
+  <p class="mb-4 text-sm text-marinho-700">Abre a opção por email e confirma a loja e a data de envio antes de pagar.</p>
+  <BotaoAmazon url="https://www.amazon.es/Cheques-Regalo-Amazon-es-mail-Amazon/dp/B07SS5PFJK/" etiqueta="Comprar cartão-presente digital na Amazon.es" />
+</section>
