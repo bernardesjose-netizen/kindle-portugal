@@ -9,7 +9,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
   {
     id: 'kindle-2026-grafite-publicidade',
     nome: 'Kindle 2026 de 6″ com publicidade',
-    detalhe: '16 GB em grafite e publicidade no ecrã de bloqueio. Na verificação de 17 de dezembro, custava 124,99 € em venda direta na Worten.',
+    detalhe: '16 GB em grafite e publicidade no ecrã de bloqueio. Na verificação de 18 de dezembro, custava 124,99 € em venda direta na Worten.',
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0G4SHXZNZ',
     alternativa: wortenGrafite,
@@ -21,12 +21,12 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'kindle-2026-roxo-publicidade',
     nome: 'Kindle 2026 de 6″ em roxo, com publicidade',
-    detalhe: '16 GB em roxo ube, com publicidade no ecrã de bloqueio. A Worten vendia diretamente esta cor por 124,99 € em 17 de dezembro.',
+    detalhe: '16 GB em roxo ube, com publicidade no ecrã de bloqueio. A Worten vendia diretamente esta cor por 124,99 € em 18 de dezembro.',
     loja: 'amazon',
     url: 'https://www.amazon.es/dp/B0G4SM81G1',
     alternativa: wortenRoxo,
@@ -38,7 +38,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Amazon.es',
     destaque: true,
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'kindle-2026-amazon',
@@ -66,7 +66,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'colorsoft-16',
@@ -80,7 +80,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'scribe-2026',
@@ -94,7 +94,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
       credito: 'Imagem: Amazon (Creators API)',
     },
     etiqueta: 'Venda direta Amazon.es',
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'scribe-colorsoft-2026',
@@ -145,7 +145,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '269,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'sleepcover-libra-colour-preta',
@@ -162,7 +162,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '39,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'sleepcover-clara-preta',
@@ -179,7 +179,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '29,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'kobo-clara-bw-preto',
@@ -196,7 +196,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '149,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-17',
+    verificadaEm: '2026-12-18',
   },
   {
     id: 'pocketbook-verse-pro',
