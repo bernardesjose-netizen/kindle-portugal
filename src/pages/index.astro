@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import { temImagemAmazonApi } from '@lib/amazon-imagens-api';
 import LigacaoCapaLivro from '@components/afiliados/LigacaoCapaLivro.astro';
 import BaseLayout from '@layouts/BaseLayout.astro';
@@ -396,6 +397,10 @@ const pillPorCategoria: Record<string, string> = {
           {guias.map((g) => (
             <li class={`caixa ${caixaPorCategoria[g.data.categoria] ?? 'caixa-marca'} group`}>
               <a href={`/guias/${g.id}`} class="block p-6">
+                {g.data.mostrar_imagem_hero && g.data.imagem_hero && (
+                  <Image src={g.data.imagem_hero} alt={g.data.imagem_hero_alt ?? g.data.titulo}
+                    width={660} loading="lazy" class="mb-4 block aspect-[2/1] w-full rounded-lg object-cover" />
+                )}
                 <span class={`pill ${pillPorCategoria[g.data.categoria] ?? ''}`}>
                   {ROTULOS_CATEGORIA_GUIA[g.data.categoria] ?? g.data.categoria}
                 </span>

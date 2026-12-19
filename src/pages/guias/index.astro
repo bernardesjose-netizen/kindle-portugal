@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Container from '@components/ui/Container.astro';
 import { getCollection } from 'astro:content';
@@ -123,7 +124,15 @@ const ASIN_FALLBACK = 'B0CFPWLGF2';
                       {g.data.titulo}
                     </h2>
                   </div>
-                  {imgSrc && (
+                  {g.data.mostrar_imagem_hero && g.data.imagem_hero ? (
+                    <Image
+                      src={g.data.imagem_hero}
+                      alt={g.data.imagem_hero_alt ?? g.data.titulo}
+                      width={192}
+                      loading="lazy"
+                      class="h-24 w-20 shrink-0 rounded-lg object-cover sm:w-24"
+                    />
+                  ) : imgSrc && (
                     <div class="shrink-0 self-start" aria-hidden="true">
                       <img
                         src={imgSrc}

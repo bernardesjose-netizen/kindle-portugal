@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-labelledby="tit desc">
+  <title id="tit">Um livro à tua escolha</title>
+  <desc id="desc">Convite pessoal para uma ida à livraria. Há três linhas para preencher à mão.</desc>
+  <rect x="2" y="2" width="896" height="536" rx="14" fill="#fffcf2" stroke="#235967" stroke-width="4"/>
+  <rect x="17" y="17" width="866" height="506" rx="5" fill="none" stroke="#cd9b50" stroke-width="1.5"/>
+  <g transform="translate(685 64)" fill="none" stroke="#235967" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 42 Q45 37 78 56 Q110 36 151 42 V126 Q111 123 78 140 Q44 123 5 126Z" fill="#ebdac0"/>
+    <path d="M14 30 Q52 25 78 51 Q104 25 142 30 V113 Q104 110 78 134 Q51 110 14 113Z" fill="#fffdf7"/>
+    <path d="M78 52V133M25 51q24 0 42 13M25 70q24 0 42 13M130 51q-24 0-42 13M130 70q-24 0-42 13" stroke-width="3"/>
+    <path d="M98 76l16-6v74l-8-7-8 12Z" stroke="none" fill="#b14337"/>
+    <path d="M79-18 Q81 2 98 4 Q81 7 79 25 Q76 7 58 4 Q76 2 79-18Z" stroke="none" fill="#ce9638"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#235967">
+    <text x="64" y="81" font-size="21" font-weight="bold" letter-spacing="5" fill="#a43432">FELIZ NATAL</text>
+    <text x="60" y="152" font-family="Georgia, serif" font-size="47" font-weight="bold" fill="#173748">Um livro à tua escolha</text>
+    <text x="63" y="202" font-size="28">Vamos juntos à livraria?</text>
+    <g font-size="23" font-weight="bold"><text x="64" y="290">Dia e hora</text><text x="64" y="371">Onde</text><text x="64" y="452">Ofereço-te</text></g>
+    <path d="M211 294H829 M211 375H829 M211 456H829" fill="none" stroke="#789492" stroke-width="1.6"/>
+    <text x="835" y="501" font-size="14" text-anchor="end" letter-spacing="2">KINDLE PORTUGAL</text>
+  </g>
+</svg>

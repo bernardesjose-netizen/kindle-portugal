@@ -95,6 +95,11 @@ const tituloId = entrada ? 'titulo-black-friday-entrada' : 'titulo-ofertas-black
       </div>
       </JanelaBlackFriday2026>
 
+      {agora < Date.parse('2026-12-25T00:00:00Z') && (
+        <a href="/guias/ainda-vais-encomendar-o-presente-de-leitura-online-2026" class:list={['mt-5 block text-base font-semibold underline underline-offset-4', entrada ? 'text-creme-50' : 'text-marinho-900']}>
+          A entrega chega tarde? Vê como reservar um livro e imprime o convite para a livraria.
+        </a>
+      )}
       {!entrada && ofertas.length > 0 && (
         <h3 class="mt-6 text-xl font-bold text-marinho-900">Kindle, Kobo e acessórios da seleção</h3>
       )}
