@@ -100,6 +100,11 @@ const tituloId = entrada ? 'titulo-black-friday-entrada' : 'titulo-ofertas-black
           A entrega chega tarde? Vê como reservar um livro e imprime o convite para a livraria.
         </a>
       )}
+      {!entrada && (
+        <a href="/produtos-estrela/um-kindle-de-16-gb-chega-para-o-presente-que-tens-em-mente-2026" class="mt-4 block text-base font-semibold text-marinho-900 underline underline-offset-4">
+          Chegam 16 GB? Calcula quanto espaço ocupam os teus livros antes de escolher o Kindle.
+        </a>
+      )}
       {!entrada && ofertas.length > 0 && (
         <h3 class="mt-6 text-xl font-bold text-marinho-900">Kindle, Kobo e acessórios da seleção</h3>
       )}

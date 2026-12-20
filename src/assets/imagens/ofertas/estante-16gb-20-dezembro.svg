@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="estante-titulo estante-desc">
+  <title id="estante-titulo">O mesmo espaço na biblioteca</title>
+  <desc id="estante-desc">Neste exemplo, trinta romances de quatro megabytes cada ocupam tanto espaço como um manual de 120 megabytes.</desc>
+  <rect width="1200" height="630" rx="26" fill="#f9f2df"/>
+  <g font-family="Georgia, serif" fill="#172f42" text-anchor="middle" font-weight="bold">
+    <text x="600" y="94" font-size="63">O mesmo espaço na biblioteca</text>
+    <path d="M85 130H1115" stroke="#b48349" stroke-width="2"/>
+    <path d="M81 399H1120" stroke="#dec69d" stroke-width="26"/>
+    <path d="M74 392H1127" stroke="#925135" stroke-width="14" stroke-linecap="round"/>
+    <g transform="translate(96 212)" fill="#216559">
+      <rect width="19" height="173" rx="3"/><path d="M3 0 V173" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 161 H16 M3 156 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(116 183)" fill="#c1573d">
+      <rect width="19" height="202" rx="3"/><path d="M3 0 V202" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 190 H16 M3 185 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(136 194)" fill="#294960">
+      <rect width="19" height="191" rx="3"/><path d="M3 0 V191" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 179 H16 M3 174 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(156 217)" fill="#dc9a3e">
+      <rect width="19" height="168" rx="3"/><path d="M3 0 V168" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 156 H16 M3 151 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(176 197)" fill="#356f85">
+      <rect width="19" height="188" rx="3"/><path d="M3 0 V188" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 176 H16 M3 171 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(196 169)" fill="#9d3e2d">
+      <rect width="19" height="216" rx="3"/><path d="M3 0 V216" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 204 H16 M3 199 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(216 197)" fill="#137769">
+      <rect width="19" height="188" rx="3"/><path d="M3 0 V188" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 176 H16 M3 171 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(236 174)" fill="#1c3246">
+      <rect width="19" height="211" rx="3"/><path d="M3 0 V211" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 199 H16 M3 194 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(256 207)" fill="#a5672a">
+      <rect width="19" height="178" rx="3"/><path d="M3 0 V178" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 166 H16 M3 161 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(276 205)" fill="#266562">
+      <rect width="19" height="180" rx="3"/><path d="M3 0 V180" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 168 H16 M3 163 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(296 170)" fill="#193552">
+      <rect width="19" height="215" rx="3"/><path d="M3 0 V215" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 203 H16 M3 198 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(316 182)" fill="#216559">
+      <rect width="19" height="203" rx="3"/><path d="M3 0 V203" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 191 H16 M3 186 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(336 192)" fill="#c1573d">
+      <rect width="19" height="193" rx="3"/><path d="M3 0 V193" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 181 H16 M3 176 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(356 212)" fill="#294960">
+      <rect width="19" height="173" rx="3"/><path d="M3 0 V173" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 161 H16 M3 156 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(376 183)" fill="#dc9a3e">
+      <rect width="19" height="202" rx="3"/><path d="M3 0 V202" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 190 H16 M3 185 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(396 194)" fill="#356f85">
+      <rect width="19" height="191" rx="3"/><path d="M3 0 V191" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 179 H16 M3 174 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(416 217)" fill="#9d3e2d">
+      <rect width="19" height="168" rx="3"/><path d="M3 0 V168" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 156 H16 M3 151 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(436 197)" fill="#137769">
+      <rect width="19" height="188" rx="3"/><path d="M3 0 V188" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 176 H16 M3 171 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(456 169)" fill="#1c3246">
+      <rect width="19" height="216" rx="3"/><path d="M3 0 V216" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 204 H16 M3 199 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(476 197)" fill="#a5672a">
+      <rect width="19" height="188" rx="3"/><path d="M3 0 V188" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 176 H16 M3 171 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(496 174)" fill="#266562">
+      <rect width="19" height="211" rx="3"/><path d="M3 0 V211" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 199 H16 M3 194 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(516 207)" fill="#193552">
+      <rect width="19" height="178" rx="3"/><path d="M3 0 V178" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 166 H16 M3 161 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(536 205)" fill="#216559">
+      <rect width="19" height="180" rx="3"/><path d="M3 0 V180" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 168 H16 M3 163 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(556 170)" fill="#c1573d">
+      <rect width="19" height="215" rx="3"/><path d="M3 0 V215" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 203 H16 M3 198 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(576 182)" fill="#294960">
+      <rect width="19" height="203" rx="3"/><path d="M3 0 V203" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 191 H16 M3 186 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(596 192)" fill="#dc9a3e">
+      <rect width="19" height="193" rx="3"/><path d="M3 0 V193" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 181 H16 M3 176 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(616 212)" fill="#356f85">
+      <rect width="19" height="173" rx="3"/><path d="M3 0 V173" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 161 H16 M3 156 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <g transform="translate(636 183)" fill="#9d3e2d">
+      <rect width="19" height="202" rx="3"/><path d="M3 0 V202" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 190 H16 M3 185 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M9 29 l4 6 -4 6 -4-6z" fill="#fff3cc"/>
+    </g>
+    <g transform="translate(656 194)" fill="#137769">
+      <rect width="19" height="191" rx="3"/><path d="M3 0 V191" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 179 H16 M3 174 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <path d="M10 28 v49" stroke="#f6dea4" stroke-width="3"/>
+    </g>
+    <g transform="translate(676 217)" fill="#1c3246">
+      <rect width="19" height="168" rx="3"/><path d="M3 0 V168" stroke="#fff" opacity=".17" stroke-width="2"/>
+      <path d="M3 11 H16 M3 156 H16 M3 151 H16" stroke="#f8dca6" opacity=".9" stroke-width="2"/>
+      <rect x="4" y="39" width="11" height="27" fill="#f3e7d0"/>
+    </g>
+    <circle cx="784" cy="279" r="44" fill="#172f42"/>
+    <path d="M763 269h42 M763 289h42" stroke="#fff5da" stroke-width="8" stroke-linecap="round"/>
+    <g transform="translate(890 158)">
+      <rect width="183" height="227" rx="9" fill="#194e50"/>
+      <rect x="7" y="1" width="176" height="223" rx="6" fill="#28736c"/>
+      <path d="M18 1V224" stroke="#113f43" stroke-width="3"/>
+      <path d="M31 16H169V208H31Z" stroke="#e9c483" fill="none" stroke-width="2"/>
+      <text x="100" y="64" font-size="29" fill="#fff6d8">Manual</text>
+      <g transform="translate(100 134)" fill="#f4d392">
+        <circle r="42" stroke="#f4d392" stroke-width="2" fill="none"/>
+        <path d="M0-51 L9-10 45 0 9 10 0 51 -9 10 -45 0 -9-10z"/>
+        <path d="M0-51V51L9 10 45 0 9-10Z" fill="#e69c56"/>
+        <circle r="5" fill="#fff6d8"/>
+      </g>
+    </g>
+    <text x="396" y="486" font-size="49">30 romances</text>
+    <text x="979" y="486" font-size="49">1 manual</text>
+    <g fill="#1d6259" font-size="42" font-family="Arial,sans-serif">
+      <text x="396" y="554">30 × 4 MB</text>
+      <text x="979" y="554">120 MB</text>
+    </g>
+  </g>
+</svg>

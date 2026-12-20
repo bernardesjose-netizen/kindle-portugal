@@ -1,0 +1,102 @@
+---
+const estantes = [
+  { nome: 'Romances', dez: 40, quantidade: 50, subtotal: '200 MB' },
+  { nome: 'Revistas', dez: 750, quantidade: 20, subtotal: '1,5 GB' },
+  { nome: 'Manuais', dez: 1200, quantidade: 35, subtotal: '4,2 GB' },
+];
+---
+
+<section class="not-prose conta" aria-label="Calculadora do espaço para livros" data-estante>
+  <h3>Quanto ocupa a tua biblioteca?</h3>
+  <p>O primeiro número é o tamanho de <strong>dez</strong> ficheiros juntos. O segundo é a quantidade que queres levar. Usa zero para deixar uma categoria de fora.</p>
+  {estantes.map(({ nome, dez, quantidade, subtotal }) => (
+    <fieldset>
+      <legend>{nome}</legend>
+      <div class="linha">
+        <label>MB por dez
+          <input type="text" inputmode="decimal" autocomplete="off" maxlength="10" value={dez} />
+        </label>
+        <label>Quantidade
+          <input type="text" inputmode="numeric" autocomplete="off" maxlength="7" value={quantidade} />
+        </label>
+        <span class="subtotal">{subtotal}</span>
+      </div>
+    </fieldset>
+  ))}
+  <div class="soma">
+    <span role="status" aria-atomic="true">Total estimado · 5,9 GB</span>
+    <button type="button" hidden>Repor exemplo</button>
+  </div>
+  <p class="nota">1 GB = 1 000 MB. Valores antes de qualquer conversão. Os cálculos ficam neste aparelho.</p>
+  <noscript>Para fazer a conta à mão, divide os MB por dez e multiplica pela quantidade. Soma as três parcelas.</noscript>
+</section>
+
+<script>
+  function iniciarContaBiblioteca() {
+    document.querySelectorAll<HTMLElement>('[data-estante]').forEach((el) => {
+      if (el.dataset.iniciada) return;
+      el.dataset.iniciada = 'sim';
+      const linhas = el.querySelectorAll('fieldset');
+      const total = el.querySelector<HTMLElement>('[role="status"]')!;
+      const repor = el.querySelector('button')!;
+      const numero = new Intl.NumberFormat('pt-PT', { maximumFractionDigits: 2 });
+      const formatar = (mb: number) => mb >= 1000 ? numero.format(mb / 1000) + ' GB'
+        : mb > 0 && mb < 0.01 ? 'Menos de 0,01 MB' : numero.format(mb) + ' MB';
+      const atualizar = () => {
+        let soma = 0;
+        let valido = true;
+        linhas.forEach((linha) => {
+          const [dez, qtd] = linha.querySelectorAll('input');
+          const a = dez.value.trim().replace(',', '.');
+          const b = qtd.value.trim();
+          const mbValido = /^\d+(?:\.\d+)?$/.test(a);
+          const qtdValida = /^\d+$/.test(b);
+          dez.setAttribute('aria-invalid', String(!mbValido));
+          qtd.setAttribute('aria-invalid', String(!qtdValida));
+          const parcela = linha.querySelector<HTMLElement>('.subtotal')!;
+          if (mbValido && qtdValida) {
+            const peso = Number(a) * Number(b) / 10;
+            soma += peso;
+            parcela.textContent = formatar(peso);
+          } else {
+            valido = false;
+            parcela.textContent = '—';
+          }
+        });
+        total.textContent = valido
+          ? 'Total estimado · ' + formatar(soma)
+          : 'Preenche os campos com números iguais ou superiores a zero. Usa quantidades inteiras.';
+      };
+      repor.hidden = false;
+      repor.addEventListener('click', () => {
+        el.querySelectorAll('input').forEach((campo) => { campo.value = campo.defaultValue; });
+        atualizar();
+      });
+      el.addEventListener('input', atualizar);
+      atualizar();
+    });
+  }
+  iniciarContaBiblioteca();
+  document.addEventListener('astro:page-load', iniciarContaBiblioteca);
+</script>
+
+<style>
+  .conta { margin-block: 1.8rem; padding: clamp(1rem, 3vw, 1.6rem); background: #f9f6ec; border: 1px solid #e2d9c7; border-radius: 1rem; color: #172f42; font-size: 1rem; line-height: 1.55; }
+  h3 { font: bold 1.6rem/1.2 Georgia, serif; }
+  p { margin-top: .65rem; }
+  fieldset { min-width: 0; margin-top: 1rem; border-top: 1px solid #d5c9b3; }
+  legend { padding-right: .65rem; font-weight: 700; }
+  .linha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, .9fr); gap: .75rem; align-items: end; margin-top: .4rem; }
+  label, .nota { font-size: .88rem; }
+  input { display: block; width: 100%; margin-top: .25rem; padding: .5rem; border: 1px solid #9c9b90; border-radius: .4rem; background: white; font-size: 1rem; }
+  input[aria-invalid="true"] { border-color: #9c331d; }
+  input:focus-visible, button:focus-visible { outline: 3px solid #d28438; outline-offset: 2px; }
+  .subtotal { padding-block: .5rem; text-align: right; font-weight: 600; color: #006356; overflow-wrap: anywhere; }
+  .soma { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; padding: .85rem 1rem; margin-top: 1.1rem; background: #172f42; border-radius: .6rem; color: white; font-weight: 700; overflow-wrap: anywhere; }
+  button { font-size: .9rem; font-weight: 500; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; min-height: 2.75rem; }
+  @media (max-width: 520px) {
+    .soma { flex-direction: column; align-items: flex-start; gap: 0; padding-block: 1rem .5rem; }
+    .linha { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem .7rem; }
+    .subtotal { grid-column: span 2; text-align: left; padding-block: .1rem; }
+  }
+</style>
