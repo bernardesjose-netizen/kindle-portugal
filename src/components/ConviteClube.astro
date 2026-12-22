@@ -1,0 +1,55 @@
+<aside class="convite not-prose" data-convite aria-label="Convite para o clube de leitura">
+  <div class="topo">
+    <svg aria-hidden="true" width="46" height="42" viewBox="0 0 46 42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M23 13Q16 6 3 8V32Q14 30 23 37Q32 30 43 32V8Q30 6 23 13V37M8 15L17 17M8 21L17 23M29 17L38 15M29 23L38 21"/>
+    </svg>
+    <h3>O nosso primeiro encontro</h3>
+  </div>
+  <div class="ficha">
+    <p>Adapta o convite e copia-o para uma mensagem ou um cartão. O que escreveres fica só nesta página.</p>
+    <label>Livro e edição<textarea data-livro rows="3">O Mandarim, de Eça de Queirós (qualquer edição integral)</textarea></label>
+    <label>Até onde ler<input data-meta value="Até ao fim do capítulo I" /></label>
+    <label>Quando e onde<input data-local value="Dia 3 de janeiro, às 16h, em minha casa" /></label>
+    <label>O teu convite<textarea readonly rows="6" data-texto>Vamos ler juntos?
+O Mandarim, de Eça de Queirós (qualquer edição integral)
+Até ao fim do capítulo I
+Dia 3 de janeiro, às 16h, em minha casa
+Traz uma pergunta para conversarmos!</textarea></label>
+    <button class="btn-marca" type="button" data-copiar>Copiar convite</button>
+    <span role="status" aria-live="polite"></span>
+  </div>
+</aside>
+<script>
+  for (const caixa of document.querySelectorAll<HTMLElement>('[data-convite]')) {
+    const campos = Array.from(caixa.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, [data-livro]'));
+    const texto = caixa.querySelector<HTMLTextAreaElement>('[data-texto]')!;
+    const estado = caixa.querySelector<HTMLElement>('[role="status"]')!;
+    function atualizar() {
+      texto.value = ['Vamos ler juntos?', ...campos.map(c => c.value.trim()), 'Traz uma pergunta para conversarmos!'].filter(Boolean).join('\n');
+      estado.textContent = '';
+    }
+    caixa.addEventListener('input', atualizar);
+    atualizar();
+    caixa.querySelector('button')!.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(texto.value);
+        estado.textContent = 'Convite copiado.';
+      } catch {
+        texto.focus();
+        texto.select();
+        estado.textContent = 'Selecionámos o convite. Escolhe Copiar no teu dispositivo.';
+      }
+    });
+  }
+</script>
+<style>
+  .convite { margin: 1.8rem 0; overflow: hidden; border-radius: 1rem; border: 1px solid #d5dad9; background: #fcfaf4; color: #172f40; }
+  .topo { background: #152f41; display: flex; align-items: center; gap: .9rem; color: #ebc582; padding: 1rem 1.25rem; }
+  svg { flex: none; }
+  h3 { font: bold 1.4rem/1.2 Georgia,serif; color: #fffaf0; margin: 0; }
+  .ficha { padding: clamp(1rem, 4vw, 1.5rem); font: 1rem/1.45 system-ui,sans-serif; }
+  label { display: block; font-weight: 650; margin: .95rem 0; }
+  input, textarea { display: block; min-width: 0; width: 100%; padding: .65rem; margin-top: .35rem; background: #fff; border: 1px solid #86979e; font-weight: 400; border-radius: .45rem; }
+  textarea[readonly] { font: 1.1rem/1.5 Georgia,serif; resize: vertical; min-height: 16rem; }
+  span { display: block; font-size: .9rem; margin-top: .5rem; }
+</style>

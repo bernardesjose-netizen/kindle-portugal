@@ -5,6 +5,7 @@ categoria: comprar
 autor:
   nome: "Kindle Portugal"
 data_publicacao: 2026-11-18
+data_revisao: 2026-12-22
 tags:
   - "oferecer Kindle"
   - "orçamento"
@@ -67,9 +68,9 @@ Se o carrinho mostrar um carregador, seguro ou serviço adicional selecionado, c
 
 A Worten anuncia entrega gratuita acima de **35 € para pequenos formatos vendidos pela Worten**, sujeita às modalidades e condições indicadas para o produto. Também apresenta levantamento gratuito em loja. Confirma na tua ficha e no carrinho a opção disponível para a morada escolhida; numa recolha, conta com a deslocação que vais fazer. [Política oficial de entregas Worten](https://www.worten.pt/worten-entregas/)
 
-Na consulta de 18 de novembro, a ficha deste Kindle indicava **10% extra em talão**. A campanha Dezcontão decorre de **17 a 23 de novembro de 2026**, com condições e exclusões. O talão corresponde a uma compra futura: mantém os **124,99 €** na parcela do leitor ao calculares o que vais pagar agora. O regulamento distingue a utilização em loja e online e exclui, entre outros, Marketplace e produtos Kobo. [Regulamento da campanha](https://www.worten.pt/i2/01M7JA2M48QQAVN7RP5RFWZ1DB/01M7JA2MC09C2H1WF49P7WQXBH)
+Na consulta de 18 de novembro, a ficha deste Kindle indicava **10% extra em talão**. A campanha Dezcontão decorreu de **17 a 23 de novembro de 2026** e já terminou. O talão servia para outra compra. O valor a pagar pelo leitor nessa altura era de **124,99 €**. O regulamento distinguia a utilização em loja e online e excluía, entre outros, o Marketplace e os produtos Kobo. [Regulamento da campanha](https://www.worten.pt/i2/01M7JA2M48QQAVN7RP5RFWZ1DB/01M7JA2MC09C2H1WF49P7WQXBH)
 
-Guarda essa vantagem futura numa nota separada. Ela só ajuda o teu orçamento posterior se a conseguires utilizar nas condições e no prazo aplicáveis.
+Na consulta de **22 de dezembro**, a Worten vendia diretamente esta variante pelos mesmos **124,99 €**. Se a loja voltar a oferecer crédito para outra compra, toma nota do prazo e das condições de utilização antes de lhe atribuíres valor.
 
 ## Compara as variantes nas lojas
 
@@ -78,7 +79,7 @@ O cartão abaixo corresponde à versão com publicidade da Worten. A alternativa
 <div class="not-prose my-7">
  <ul class="grid max-w-md gap-4">
   {OFERTAS_BLACK_FRIDAY_2026.filter((oferta) => oferta.id === 'kindle-2026-grafite-publicidade').map((oferta) => (
-   <CartaoOfertaBlackFriday2026 oferta={{ ...oferta, verificadaEm: '2026-11-18' }} />
+   <CartaoOfertaBlackFriday2026 oferta={oferta} />
   ))}
  </ul>
  <div class="mt-4"><BotaoAmazon url="https://www.amazon.es/dp/B0G4SHH6YH">Consultar a versão sem publicidade na Amazon.es</BotaoAmazon></div>

@@ -100,6 +100,7 @@ const tituloId = entrada ? 'titulo-black-friday-entrada' : 'titulo-ofertas-black
           A entrega chega tarde? Vê como reservar um livro e imprime o convite para a livraria.
         </a>
       )}
+      {!entrada && <p class="mt-4 text-marinho-900">Para acompanhar o livro que vais oferecer, <a href="/blog/clube-de-leitura-kindle-edicoes-diferentes" class="font-semibold underline underline-offset-4">prepara um convite para um clube de leitura a dois</a>.</p>}
       {!entrada && agora < Date.parse('2026-12-25T00:00:00Z') && (
         <a href="/guias/o-leitor-ja-chegou-e-a-caixa-vai-ficar-fechada-ate-ao-natal-2026" class="mt-4 block text-base font-semibold text-marinho-900 underline underline-offset-4">
           Já tens o Kindle? Confere o modelo, a cor e o prazo de devolução antes de o embrulhares.
