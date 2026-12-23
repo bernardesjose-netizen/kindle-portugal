@@ -1,0 +1,111 @@
+---
+const ideias = [
+  { opcao: 'Para quem gosta de rir', mensagem: 'Já te ouvi dizer que, se fosses para a política, punhas aquilo tudo em ordem. O Calisto também ia cheio de boas intenções. Espreita A Queda d’um Anjo, do Camilo.' },
+  { opcao: 'Para quem tem saudades de Lisboa', mensagem: 'Sempre que me falas do liceu, vejo a cidade que conheceste e eu já não apanhei. Felicidade, do João Tordo, começa em Lisboa, em 1973. Quero saber se a reconheces.' },
+  { opcao: 'Para quem já leu tudo', mensagem: 'Desta vez tens direito a escolher o primeiro. A única condição é dizeres-me qual foi, para eu não to voltar a oferecer para o ano.' },
+];
+---
+<div data-cartao-natal class="not-prose my-8 overflow-hidden rounded-2xl border border-dourado-300 bg-creme-50 text-marinho-900">
+  <div class="space-y-4 p-5 sm:p-7" data-editar hidden>
+    <p class="text-xl font-bold">O teu cartão de Natal</p>
+    <p class="text-sm">Escolhe um exemplo para substituir a mensagem. O que escreveres fica só nesta página.</p>
+    <div class="flex flex-wrap gap-2">
+      {ideias.map(({ opcao, mensagem }) => (
+        <button type="button" class="rounded-full border border-marinho-300 bg-white px-3 py-2 text-sm font-semibold text-marinho-900 hover:bg-dourado-100" data-exemplo={mensagem}>{opcao}</button>
+      ))}
+    </div>
+    <label class="block text-sm font-semibold">Para
+      <input class="mt-1 block w-full min-w-0 rounded-lg border border-marinho-300 bg-white p-3 text-base font-normal" data-para autocomplete="off" maxlength="42" value="Para a minha irmã," />
+    </label>
+    <label class="block text-sm font-semibold">Dedicatória
+      <textarea class="mt-1 block w-full min-w-0 rounded-lg border border-marinho-300 bg-white p-3 text-base font-normal" rows="5" data-dedicatoria maxlength="320" autocomplete="off">{ideias[0].mensagem}</textarea>
+    </label>
+    <label class="block text-sm font-semibold">Assinatura ou data
+      <input class="mt-1 block w-full min-w-0 rounded-lg border border-marinho-300 bg-white p-3 text-base font-normal" data-assinatura maxlength="50" autocomplete="off" value="Natal de 2026" />
+    </label>
+  </div>
+  <div data-bilhete>
+    <div class="ornamento" aria-hidden="true">✦</div>
+    <p data-saudacao>Para a minha irmã,</p>
+    <p data-corpo>{ideias[0].mensagem}</p>
+    <p data-fecho>Natal de 2026</p>
+  </div>
+  <div class="px-5 pb-5 sm:px-7" data-acoes hidden>
+    <button type="button" data-imprimir class="btn-marca w-full px-4 py-3 sm:w-auto">Imprimir só o cartão</button>
+    <p class="mt-3 text-sm">Para sair só a dedicatória, desativa os cabeçalhos e rodapés na janela de impressão.</p>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-cartao-natal]').forEach((el) => {
+    const para = el.querySelector<HTMLInputElement>('[data-para]')!;
+    const texto = el.querySelector<HTMLTextAreaElement>('[data-dedicatoria]')!;
+    const de = el.querySelector<HTMLInputElement>('[data-assinatura]')!;
+    function mostrar() {
+      el.querySelector('[data-saudacao]')!.textContent = para.value;
+      el.querySelector('[data-corpo]')!.textContent = texto.value.replace(/\s+/g, ' ').trim();
+      el.querySelector('[data-fecho]')!.textContent = de.value;
+    }
+    el.querySelectorAll<HTMLButtonElement>('[data-exemplo]').forEach((botao) => {
+      botao.addEventListener('click', () => {
+        texto.value = botao.dataset.exemplo ?? '';
+        mostrar();
+        texto.focus();
+      });
+    });
+    el.addEventListener('input', mostrar);
+    el.querySelector('[data-imprimir]')!.addEventListener('click', () => {
+      mostrar();
+      document.body.classList.add('imprimir-dedicatoria');
+      window.addEventListener('afterprint', () => document.body.classList.remove('imprimir-dedicatoria'), { once: true });
+      window.print();
+    });
+    el.querySelectorAll<HTMLElement>('[data-editar], [data-acoes]').forEach((zona) => zona.hidden = false);
+    mostrar();
+  });
+</script>
+
+<style>
+  [data-bilhete] {
+    margin: 0 1.25rem 1.5rem;
+    padding: 1.5rem;
+    border: 1px dashed #956d29;
+    outline: 1px solid #d5b882;
+    outline-offset: -7px;
+    background: white;
+    color: #182f3d;
+    font: 1.12rem/1.5 Georgia, serif;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+  }
+  .ornamento { font-size: 1.6rem; color: #a36121; text-align: center; }
+  [data-bilhete] p { margin: .8rem 0; }
+  [data-saudacao] { font-style: italic; }
+  [data-fecho] { text-align: right; }
+</style>
+<style is:global>
+  @media print {
+    body.imprimir-dedicatoria *:has([data-bilhete]) > :not([data-bilhete]):not(:has([data-bilhete])),
+    body.imprimir-dedicatoria > :not(:has([data-bilhete])) { display: none !important; }
+    html:has(body.imprimir-dedicatoria), body.imprimir-dedicatoria, body.imprimir-dedicatoria *:has([data-bilhete]) {
+      min-height: 0 !important;
+      height: auto !important;
+      display: block !important;
+      background: none !important;
+      border: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      width: auto !important;
+      max-width: none !important;
+      overflow: visible !important;
+    }
+    html:has(body.imprimir-dedicatoria)::before, html:has(body.imprimir-dedicatoria)::after,
+    body.imprimir-dedicatoria::before, body.imprimir-dedicatoria::after { display: none !important; }
+    body.imprimir-dedicatoria [data-bilhete] {
+      break-inside: avoid;
+      margin: 10mm auto;
+      width: min(125mm, 95%);
+      font-size: 13pt;
+    }
+  }
+</style>
