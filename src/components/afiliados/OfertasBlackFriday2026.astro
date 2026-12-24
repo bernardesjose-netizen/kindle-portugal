@@ -95,7 +95,12 @@ const tituloId = entrada ? 'titulo-black-friday-entrada' : 'titulo-ofertas-black
       </div>
       </JanelaBlackFriday2026>
 
-      {agora < Date.parse('2026-12-25T00:00:00Z') && (
+      {agora < Date.parse('2026-12-26T00:00:00Z') && (
+        <a href="/blog/um-conto-de-natal-em-portugues-para-ler-na-vespera-2026" class:list={['mt-5 block text-base font-semibold underline underline-offset-4', entrada ? 'text-creme-50' : 'text-marinho-900']}>
+          Um conto de Natal para ler à mesa. Quem faz de D. Afonso em «Os Netos»?
+        </a>
+      )}
+      {!entrada && agora < Date.parse('2026-12-25T00:00:00Z') && (
         <a href="/guias/ainda-vais-encomendar-o-presente-de-leitura-online-2026" class:list={['mt-5 block text-base font-semibold underline underline-offset-4', entrada ? 'text-creme-50' : 'text-marinho-900']}>
           A entrega chega tarde? Vê como reservar um livro e imprime o convite para a livraria.
         </a>
