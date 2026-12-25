@@ -89,12 +89,17 @@ const tituloId = entrada ? 'titulo-black-friday-entrada' : 'titulo-ofertas-black
       </ul>
       <DestaqueBlackWook />
       <div slot="depois">
-        <h2 class="text-2xl font-bold sm:text-3xl">Leitores e acessórios para oferecer no Natal</h2>
+        <h2 class="text-2xl font-bold sm:text-3xl">Leitores digitais e acessórios para as férias de inverno</h2>
         <p class="mt-2 max-w-2xl text-sm leading-relaxed">Compara modelos e capas. Cada ficha indica quando o preço e o vendedor foram observados.</p>
         {entrada && <a href={GUIA_BLACK_FRIDAY + '#ofertas-black-friday'} class="btn-marca mt-4 w-fit px-5 py-3">Ver os {emCampanha.length} produtos da seleção</a>}
       </div>
       </JanelaBlackFriday2026>
 
+      {agora < Date.parse('2027-01-11T00:00:00Z') && (
+        <a href="/guias/recebeste-um-kindle-e-queres-comecar-pelo-teu-primeiro-livro-2026" class:list={['mt-5 block text-lg font-bold underline underline-offset-4', entrada ? 'text-creme-50' : 'text-marinho-900']}>
+          Recebeste um Kindle? Abre o primeiro livro com um conto português gratuito.
+        </a>
+      )}
       {agora < Date.parse('2026-12-26T00:00:00Z') && (
         <a href="/blog/um-conto-de-natal-em-portugues-para-ler-na-vespera-2026" class:list={['mt-5 block text-base font-semibold underline underline-offset-4', entrada ? 'text-creme-50' : 'text-marinho-900']}>
           Um conto de Natal para ler à mesa. Quem faz de D. Afonso em «Os Netos»?
