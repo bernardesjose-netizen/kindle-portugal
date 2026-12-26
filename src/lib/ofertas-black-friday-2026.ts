@@ -22,7 +22,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-25',
+    verificadaEm: '2026-12-26',
   },
   {
     id: 'kindle-2026-roxo-publicidade',
@@ -40,7 +40,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     },
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-25',
+    verificadaEm: '2026-12-26',
   },
   {
     id: 'kindle-2026-amazon',
@@ -147,7 +147,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '269,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-25',
+    verificadaEm: '2026-12-26',
   },
   {
     id: 'sleepcover-libra-colour-preta',
@@ -164,7 +164,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '39,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-25',
+    verificadaEm: '2026-12-26',
   },
   {
     id: 'sleepcover-clara-preta',
@@ -181,7 +181,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '29,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-25',
+    verificadaEm: '2026-12-26',
   },
   {
     id: 'kobo-clara-colour-preto',
@@ -197,7 +197,7 @@ export const OFERTAS_BLACK_FRIDAY_2026 = [
     preco: '189,99 €',
     etiqueta: 'Venda direta Worten',
     destaque: true,
-    verificadaEm: '2026-12-25',
+    verificadaEm: '2026-12-26',
   },
   {
     id: 'pocketbook-verse-pro',
