@@ -1,0 +1,30 @@
+---
+const dias = [
+  ['01', 'Sexta-feira', 'Escolhe', 'Que pergunta levas contigo quando fechas o livro?'],
+  ['04', 'Segunda-feira', 'Experimenta', 'O livro estava à mão quando tiveste tempo para ler?'],
+  ['07', 'Quinta-feira', 'Ajusta', 'O que mudavas primeiro, a hora, o lugar ou o livro?'],
+];
+---
+<aside class="semana not-prose" aria-label="Três momentos de leitura em janeiro de 2027">
+  <div class="topo">Janeiro de 2027 <span>Primeira semana</span></div>
+  <ol role="list">
+    {dias.map(([data, dia, verbo, pergunta]) => (
+      <li>
+        <time datetime={'2027-01-' + data}><b>{data}</b> {dia}</time>
+        <strong>{verbo}</strong>
+        <span>{pergunta}</span>
+      </li>
+    ))}
+  </ol>
+</aside>
+<style>
+  .semana { container-type: inline-size; margin: 1.65rem 0; border: 1px solid #e6d9c4; border-radius: 1rem; overflow: hidden; color: #152537; background: #fcf8f0; }
+  .topo { background: #142438; color: #fffaf0; padding: .8rem 1rem; display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; justify-content: space-between; font-weight: 700; }
+  .topo span { font-size: .88rem; color: #ffe2b2; font-weight: 500; }
+  .semana ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0,1fr); gap: 1px; background: #e6d9c4; }
+  .semana li { padding: 1rem; display: grid; align-content: start; gap: .35rem; background: #fcf8f0; line-height: 1.45; margin: 0; font-size: 1rem; }
+  time { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; font-size: .86rem; }
+  time b { font-size: 1.65rem; color: #934600; font-variant-numeric: tabular-nums; }
+  .semana strong { font-size: 1.08rem; }
+  @container (min-width: 35rem) { .semana ol { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+</style>
